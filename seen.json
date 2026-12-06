@@ -1890,6 +1890,66 @@
   },
   {
    "buyer_protection": true,
+   "extra": "Sehr gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11103610306",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "cartouche de 2 jeux",
+   "url": "https://www.vinted.at/items/11103610306-cartouche-de-2-jeux"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "PlayStation · Sehr gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11103510380",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 55.0,
+   "search": "Game Boy",
+   "title": "Console Sony playstation 3 fat 40gb modello cechg04– Solo console, non testata",
+   "url": "https://www.vinted.at/items/11103510380-console-sony-playstation-3-fat-40gb-modello-cechg04-solo-console-non-testata"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Neu, ohne Etikett",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11103476209",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 23.0,
+   "search": "Game Boy",
+   "title": "The legend of Zelda minish Cap Nintendo Game Boy advance",
+   "url": "https://www.vinted.at/items/11103476209-the-legend-of-zelda-minish-cap-nintendo-game-boy-advance"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Sehr gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11103462831",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 24.0,
+   "search": "Game Boy",
+   "title": "The legend of Zelda minish cap/ Link to the past Nintendo Game Boy advance (cartmod)",
+   "url": "https://www.vinted.at/items/11103462831-the-legend-of-zelda-minish-cap-link-to-the-past-nintendo-game-boy-advance-cartmod"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Sehr gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11103312366",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 30.0,
+   "search": "Game Boy",
+   "title": "Sword of Mana Square Enix GBA Nintendo Originale Pal Ita",
+   "url": "https://www.vinted.at/items/11103312366-sword-of-mana-square-enix-gba-nintendo-originale-pal-ita"
+  },
+  {
+   "buyer_protection": true,
    "extra": "Neu, mit Etikett",
    "found_at": "2026-12-06T00:30:18+00:00",
    "id": "11103283530",
@@ -1947,6 +2007,18 @@
    "search": "Game Boy",
    "title": "LCD-Spiel Handheld Football Fußball-Match 80er",
    "url": "https://www.vinted.at/items/11102821190-lcd-spiel-handheld-football-fussball-match-80er"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Neu, ohne Etikett",
+   "found_at": "2026-12-05T22:14:43+00:00",
+   "id": "11102190150",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 45.0,
+   "search": "Game Boy",
+   "title": "Gameboy",
+   "url": "https://www.vinted.at/items/11102190150-gameboy"
   },
   {
    "buyer_protection": true,
@@ -2010,30 +2082,6 @@
   },
   {
    "buyer_protection": true,
-   "extra": "Neu, ohne Etikett",
-   "found_at": "2026-12-05T22:14:43+00:00",
-   "id": "11102190150",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 45.0,
-   "search": "Game Boy",
-   "title": "Gameboy",
-   "url": "https://www.vinted.at/items/11102190150-gameboy"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-05T22:59:55+00:00",
-   "id": "11102624144",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 40.0,
-   "search": "Game Boy",
-   "title": "Pokémon version bleue",
-   "url": "https://www.vinted.at/items/11102624144-pokemon-version-bleue"
-  },
-  {
-   "buyer_protection": true,
    "extra": "Sehr gut",
    "found_at": "2026-12-05T22:59:55+00:00",
    "id": "11102612120",
@@ -2060,6 +2108,30 @@
    "buyer_protection": true,
    "extra": "Sehr gut",
    "found_at": "2026-12-05T22:59:55+00:00",
+   "id": "11102624144",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 40.0,
+   "search": "Game Boy",
+   "title": "Pokémon version bleue",
+   "url": "https://www.vinted.at/items/11102624144-pokemon-version-bleue"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Gameboy · Sehr gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11098470458",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Videogiochi vintege",
+   "url": "https://www.vinted.at/items/11098470458-videogiochi-vintege"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Sehr gut",
+   "found_at": "2026-12-05T22:59:55+00:00",
    "id": "11102569482",
    "paylivery": false,
    "platform": "vinted",
@@ -2067,66 +2139,6 @@
    "search": "Game Boy",
    "title": "Videogioco SolarStriker Nintendo Game Boy USA con manuale originale",
    "url": "https://www.vinted.at/items/11102569482-videogioco-solarstriker-nintendo-game-boy-usa-con-manuale-originale"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-05T22:59:55+00:00",
-   "id": "11102515398",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 25.0,
-   "search": "Game Boy",
-   "title": "Videogioco Ms. Pac-Man Nintendo Game Boy con manuale e istruzioni italiane GiG",
-   "url": "https://www.vinted.at/items/11102515398-videogioco-ms-pac-man-nintendo-game-boy-con-manuale-e-istruzioni-italiane-gig"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-05T22:59:55+00:00",
-   "id": "11102520029",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Pokemon Puzzle Challenge",
-   "url": "https://www.vinted.at/items/11102520029-pokemon-puzzle-challenge"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-05T22:59:55+00:00",
-   "id": "11102497664",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 35.0,
-   "search": "Game Boy",
-   "title": "R4 noire DsPico",
-   "url": "https://www.vinted.at/items/11102497664-r4-noire-dspico"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Gut",
-   "found_at": "2026-12-05T22:59:55+00:00",
-   "id": "11102476592",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 55.0,
-   "search": "Game Boy",
-   "title": "Pokemon argent et jaune",
-   "url": "https://www.vinted.at/items/11102476592-pokemon-argent-et-jaune"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-05T22:59:55+00:00",
-   "id": "11102390123",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 50.0,
-   "search": "Game Boy",
-   "title": "Nintendo Game Boy Advance - Pitfall The Mayan Adventure Complet en Boite",
-   "url": "https://www.vinted.at/items/11102390123-nintendo-game-boy-advance-pitfall-the-mayan-adventure-complet-en-boite"
   },
   {
    "buyer_protection": true,
@@ -2154,27 +2166,63 @@
   },
   {
    "buyer_protection": true,
-   "extra": "Neu, ohne Etikett",
+   "extra": "Sehr gut",
    "found_at": "2026-12-05T22:59:55+00:00",
-   "id": "11102383472",
+   "id": "11102515398",
    "paylivery": false,
    "platform": "vinted",
-   "price": 20.0,
+   "price": 25.0,
    "search": "Game Boy",
-   "title": "Lotto di 3 giochi",
-   "url": "https://www.vinted.at/items/11102383472-lotto-di-3-giochi"
+   "title": "Videogioco Ms. Pac-Man Nintendo Game Boy con manuale e istruzioni italiane GiG",
+   "url": "https://www.vinted.at/items/11102515398-videogioco-ms-pac-man-nintendo-game-boy-con-manuale-e-istruzioni-italiane-gig"
   },
   {
    "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-05T22:14:43+00:00",
-   "id": "11102279376",
+   "extra": "Nintendo · Neu, ohne Etikett",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11103699173",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 42.0,
+   "search": "Game Boy",
+   "title": "Accessori Controller Nintendo Switch Oled nuovi\nPrezzo:",
+   "url": "https://www.vinted.at/items/11103699173-accessori-controller-nintendo-switch-oled-nuovi-prezzo"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Nintendo · Sehr gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11103552236",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 35.0,
+   "search": "Game Boy",
+   "title": "Jouet",
+   "url": "https://www.vinted.at/items/11103552236-jouet"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Nintendo · Zufriedenstellend",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11103512735",
    "paylivery": false,
    "platform": "vinted",
    "price": 45.0,
    "search": "Game Boy",
-   "title": "Pokémon Version Or Game Boy (Original FR)",
-   "url": "https://www.vinted.at/items/11102279376-pokemon-version-or-game-boy-original-fr"
+   "title": "Nintendo Switch Pro Controller schwarz-transparent",
+   "url": "https://www.vinted.at/items/11103512735-nintendo-switch-pro-controller-schwarz-transparent"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Nintendo · Neu, mit Etikett",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11103311961",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 35.0,
+   "search": "Game Boy",
+   "title": "Le lot",
+   "url": "https://www.vinted.at/items/11103311961-le-lot"
   },
   {
    "buyer_protection": true,
@@ -2204,18 +2252,6 @@
    "buyer_protection": true,
    "extra": "Nintendo · Sehr gut",
    "found_at": "2026-12-06T00:30:18+00:00",
-   "id": "11103209358",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 60.0,
-   "search": "Game Boy",
-   "title": "Pochette Étui Case Zelda Édition Limitée 40 Ans Nintendo Switch 2",
-   "url": "https://www.vinted.at/items/11103209358-pochette-etui-case-zelda-edition-limitee-40-ans-nintendo-switch-2"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Nintendo · Sehr gut",
-   "found_at": "2026-12-06T00:30:18+00:00",
    "id": "11103172615",
    "paylivery": false,
    "platform": "vinted",
@@ -2223,6 +2259,18 @@
    "search": "Game Boy",
    "title": "Console DS",
    "url": "https://www.vinted.at/items/11103172615-console-ds"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Nintendo · Sehr gut",
+   "found_at": "2026-12-06T00:30:18+00:00",
+   "id": "11103209358",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 60.0,
+   "search": "Game Boy",
+   "title": "Pochette Étui Case Zelda Édition Limitée 40 Ans Nintendo Switch 2",
+   "url": "https://www.vinted.at/items/11103209358-pochette-etui-case-zelda-edition-limitee-40-ans-nintendo-switch-2"
   },
   {
    "buyer_protection": true,
@@ -2250,6 +2298,18 @@
   },
   {
    "buyer_protection": true,
+   "extra": "Nintendo · Zufriedenstellend",
+   "found_at": "2026-12-05T23:45:46+00:00",
+   "id": "11103023893",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 49.0,
+   "search": "Game Boy",
+   "title": "Nintendo DS Lite di colore bianco",
+   "url": "https://www.vinted.at/items/11103023893-nintendo-ds-lite-di-colore-bianco"
+  },
+  {
+   "buyer_protection": true,
    "extra": "Nintendo · Sehr gut",
    "found_at": "2026-12-06T00:30:18+00:00",
    "id": "11103086678",
@@ -2274,15 +2334,15 @@
   },
   {
    "buyer_protection": true,
-   "extra": "Nintendo · Zufriedenstellend",
+   "extra": "Nintendo · Gut",
    "found_at": "2026-12-05T23:45:46+00:00",
-   "id": "11103023893",
+   "id": "11099868764",
    "paylivery": false,
    "platform": "vinted",
-   "price": 40.0,
+   "price": 54.99,
    "search": "Game Boy",
-   "title": "Nintendo DS Lite di colore bianco",
-   "url": "https://www.vinted.at/items/11103023893-nintendo-ds-lite-di-colore-bianco"
+   "title": "Nintendo 2DS – Noire et bleue",
+   "url": "https://www.vinted.at/items/11099868764-nintendo-2ds-noire-et-bleue"
   },
   {
    "buyer_protection": true,
@@ -2298,27 +2358,15 @@
   },
   {
    "buyer_protection": true,
-   "extra": "Nintendo · Gut",
+   "extra": "Nintendo · Sehr gut",
    "found_at": "2026-12-05T23:45:46+00:00",
-   "id": "11099868764",
+   "id": "11102839043",
    "paylivery": false,
    "platform": "vinted",
-   "price": 54.99,
+   "price": 44.99,
    "search": "Game Boy",
-   "title": "Nintendo 2DS – Noire et bleue",
-   "url": "https://www.vinted.at/items/11099868764-nintendo-2ds-noire-et-bleue"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-06T00:30:18+00:00",
-   "id": "11103056887",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 36.9,
-   "search": "Game Boy",
-   "title": "Star Wars Rebel Assault II The Hidden Empire PC BigBox",
-   "url": "https://www.vinted.at/items/11103056887-star-wars-rebel-assault-ii-the-hidden-empire-pc-bigbox"
+   "title": "Nintendo dS Lite",
+   "url": "https://www.vinted.at/items/11102839043-nintendo-ds-lite"
   },
   {
    "buyer_protection": true,
@@ -2331,18 +2379,6 @@
    "search": "Game Boy",
    "title": "Volant et pédalier HORI Mario Kart Racing Wheel Pro Mini – Nintendo Switch / PC",
    "url": "https://www.vinted.at/items/11102920161-volant-et-pedalier-hori-mario-kart-racing-wheel-pro-mini-nintendo-switch-pc"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Nintendo · Sehr gut",
-   "found_at": "2026-12-05T23:45:46+00:00",
-   "id": "11102839043",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 44.99,
-   "search": "Game Boy",
-   "title": "Nintendo dS Lite",
-   "url": "https://www.vinted.at/items/11102839043-nintendo-ds-lite"
   },
   {
    "buyer_protection": true,
@@ -2382,30 +2418,6 @@
   },
   {
    "buyer_protection": true,
-   "extra": "Nintendo · Gut",
-   "found_at": "2026-12-05T22:59:55+00:00",
-   "id": "11102663201",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 44.99,
-   "search": "Game Boy",
-   "title": "Wii Konsole",
-   "url": "https://www.vinted.at/items/11102663201-wii-konsole"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Nintendo · Neu, mit Etikett",
-   "found_at": "2026-12-05T23:45:46+00:00",
-   "id": "11102774755",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 60.0,
-   "search": "Game Boy",
-   "title": "Pack Pokémon Groudon Bigben Nintendo 3DS / XL – Neuf Scellé Collector",
-   "url": "https://www.vinted.at/items/11102774755-pack-pokemon-groudon-bigben-nintendo-3ds-xl-neuf-scelle-collector"
-  },
-  {
-   "buyer_protection": true,
    "extra": "Nintendo · Neu, ohne Etikett",
    "found_at": "2026-12-05T22:59:55+00:00",
    "id": "11102619701",
@@ -2419,6 +2431,18 @@
   {
    "buyer_protection": true,
    "extra": "Sehr gut",
+   "found_at": "2026-12-06T00:30:18+00:00",
+   "id": "11103056887",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 36.9,
+   "search": "Game Boy",
+   "title": "Star Wars Rebel Assault II The Hidden Empire PC BigBox",
+   "url": "https://www.vinted.at/items/11103056887-star-wars-rebel-assault-ii-the-hidden-empire-pc-bigbox"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Sehr gut",
    "found_at": "2026-12-05T22:59:55+00:00",
    "id": "11102666143",
    "paylivery": false,
@@ -2427,6 +2451,30 @@
    "search": "Game Boy",
    "title": "Golden Sun Deutsch - Gameboy Advance Spiel",
    "url": "https://www.vinted.at/items/11102666143-golden-sun-deutsch-gameboy-advance-spiel"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Sehr gut",
+   "found_at": "2026-12-05T22:59:55+00:00",
+   "id": "11102497664",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 35.0,
+   "search": "Game Boy",
+   "title": "R4 noire DsPico",
+   "url": "https://www.vinted.at/items/11102497664-r4-noire-dspico"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Sehr gut",
+   "found_at": "2026-12-05T22:59:55+00:00",
+   "id": "11102390123",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Nintendo Game Boy Advance - Pitfall The Mayan Adventure Complet en Boite",
+   "url": "https://www.vinted.at/items/11102390123-nintendo-game-boy-advance-pitfall-the-mayan-adventure-complet-en-boite"
   },
   {
    "buyer_protection": true,
@@ -2451,6 +2499,30 @@
    "search": "Game Boy",
    "title": "Nintendo DS Lite noire, qui s’allume et se charge.",
    "url": "https://www.vinted.at/items/11101267351-nintendo-ds-lite-noire-qui-sallume-et-se-charge"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Neu, ohne Etikett",
+   "found_at": "2026-12-05T20:34:50+00:00",
+   "id": "11100669748",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 56.0,
+   "search": "Game Boy",
+   "title": "Console rétro portable RetroSnap Play (R36S)",
+   "url": "https://www.vinted.at/items/11100669748-console-retro-portable-retrosnap-play-r36s"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Nintendo · Sehr gut",
+   "found_at": "2026-12-05T19:45:35+00:00",
+   "id": "11099057856",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 60.0,
+   "search": "Game Boy",
+   "title": "Nintendo DS Lite azzurro completo",
+   "url": "https://www.vinted.at/items/11099057856-nintendo-ds-lite-azzurro-completo"
   },
   {
    "buyer_protection": true,
@@ -2502,6 +2574,18 @@
   },
   {
    "buyer_protection": true,
+   "extra": "Nintendo · Sehr gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11098117182",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 55.0,
+   "search": "Game Boy",
+   "title": "Nintendo DS Lite Black",
+   "url": "https://www.vinted.at/items/11098117182-nintendo-ds-lite-black"
+  },
+  {
+   "buyer_protection": true,
    "extra": "Gut",
    "found_at": "2026-12-05T21:25:42+00:00",
    "id": "11101597128",
@@ -2511,42 +2595,6 @@
    "search": "Game Boy",
    "title": "Lotto 2 giochi NES Classics Game Boy Advance – Donkey Kong e Pac-Man",
    "url": "https://www.vinted.at/items/11101597128-lotto-2-giochi-nes-classics-game-boy-advance-donkey-kong-e-pac-man"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Nintendo · Sehr gut",
-   "found_at": "2026-12-05T19:45:35+00:00",
-   "id": "11099057856",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 60.0,
-   "search": "Game Boy",
-   "title": "Nintendo DS Lite azzurro completo",
-   "url": "https://www.vinted.at/items/11099057856-nintendo-ds-lite-azzurro-completo"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Neu, ohne Etikett",
-   "found_at": "2026-12-05T20:34:50+00:00",
-   "id": "11100669748",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 56.0,
-   "search": "Game Boy",
-   "title": "Console rétro portable RetroSnap Play (R36S)",
-   "url": "https://www.vinted.at/items/11100669748-console-retro-portable-retrosnap-play-r36s"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-05T21:25:42+00:00",
-   "id": "11101412571",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 35.0,
-   "search": "Game Boy",
-   "title": "Lot jeux Game Boy & GBA : Super Mario Land (+ notice) + Tintin au Tibet + Rayman Advance",
-   "url": "https://www.vinted.at/items/11101412571-lot-jeux-game-boy-gba-super-mario-land-notice-tintin-au-tibet-rayman-advance"
   },
   {
    "buyer_protection": true,
@@ -2574,54 +2622,6 @@
   },
   {
    "buyer_protection": true,
-   "extra": "Neu, mit Etikett",
-   "found_at": "2026-12-05T20:34:50+00:00",
-   "id": "11101214136",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 25.0,
-   "search": "Game Boy",
-   "title": "Shark Tale gioco Gameboy Advance",
-   "url": "https://www.vinted.at/items/11101214136-shark-tale-gioco-gameboy-advance"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Sony · Sehr gut",
-   "found_at": "2026-12-05T20:34:50+00:00",
-   "id": "11100244367",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 45.0,
-   "search": "Game Boy",
-   "title": "Sony PlayStation console en portefeuille PlayStation 1 PS1 gris cuir Végan wallet vintage",
-   "url": "https://www.vinted.at/items/11100244367-sony-playstation-console-en-portefeuille-playstation-1-ps1-gris-cuir-vegan-wallet-vintage"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Pokémon · Sehr gut",
-   "found_at": "2026-12-05T20:34:50+00:00",
-   "id": "11100220303",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 45.0,
-   "search": "Game Boy",
-   "title": "Coffret 8 Badges de la Ligue Pokemon des GYM leaders pin's métal des jeux Pokemon",
-   "url": "https://www.vinted.at/items/11100220303-coffret-8-badges-de-la-ligue-pokemon-des-gym-leaders-pins-metal-des-jeux-pokemon"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Neu, ohne Etikett",
-   "found_at": "2026-12-06T00:30:18+00:00",
-   "id": "11100995001",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 25.0,
-   "search": "Game Boy",
-   "title": "Super Mario Famicom GBA",
-   "url": "https://www.vinted.at/items/11100995001-super-mario-famicom-gba"
-  },
-  {
-   "buyer_protection": true,
    "extra": "Gut",
    "found_at": "2026-12-05T23:45:46+00:00",
    "id": "11102779625",
@@ -2631,6 +2631,66 @@
    "search": "Game Boy",
    "title": "Super Mario advance 2 la guida completa",
    "url": "https://www.vinted.at/items/11102779625-super-mario-advance-2-la-guida-completa"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Advance · Sehr gut",
+   "found_at": "2026-12-06T00:30:18+00:00",
+   "id": "11095759565",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 23.0,
+   "search": "Game Boy",
+   "title": "Kit d'enceintes PC 2.1 Advance SoundPhonic",
+   "url": "https://www.vinted.at/items/11095759565-kit-denceintes-pc-21-advance-soundphonic"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Advance · Neu, mit Etikett",
+   "found_at": "2026-12-06T00:30:18+00:00",
+   "id": "11095720358",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 30.0,
+   "search": "Game Boy",
+   "title": "Refroidisseur ordinateur portable",
+   "url": "https://www.vinted.at/items/11095720358-refroidisseur-ordinateur-portable"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Advance · Neu, ohne Etikett",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11094643648",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 30.0,
+   "search": "Game Boy",
+   "title": "Ancienne station musicale pour iPod et iPhone",
+   "url": "https://www.vinted.at/items/11094643648-ancienne-station-musicale-pour-ipod-et-iphone"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Advance · Sehr gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11092836491",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Kitesurf Advance kaiman 15",
+   "url": "https://www.vinted.at/items/11092836491-kitesurf-advance-kaiman-15"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Advanced · Gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11093037722",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "PC Advantech modello ARK-2123,",
+   "url": "https://www.vinted.at/items/11093037722-pc-advantech-modello-ark-2123"
   },
   {
    "buyer_protection": true,
@@ -2682,54 +2742,6 @@
   },
   {
    "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-05T21:25:42+00:00",
-   "id": "11101337713",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 30.0,
-   "search": "Game Boy",
-   "title": "No more héros 1 et 2 Wii",
-   "url": "https://www.vinted.at/items/11101337713-no-more-heros-1-et-2-wii"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Advance · Sehr gut",
-   "found_at": "2026-12-06T00:30:18+00:00",
-   "id": "11095759565",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 23.0,
-   "search": "Game Boy",
-   "title": "Kit d'enceintes PC 2.1 Advance SoundPhonic",
-   "url": "https://www.vinted.at/items/11095759565-kit-denceintes-pc-21-advance-soundphonic"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Gut",
-   "found_at": "2026-12-05T20:34:50+00:00",
-   "id": "11101110029",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 55.0,
-   "search": "Game Boy",
-   "title": "Pokémon Zaffiro - Gameboy Advance",
-   "url": "https://www.vinted.at/items/11101110029-pokemon-zaffiro-gameboy-advance"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Advance · Neu, mit Etikett",
-   "found_at": "2026-12-06T00:30:18+00:00",
-   "id": "11095720358",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 30.0,
-   "search": "Game Boy",
-   "title": "Refroidisseur ordinateur portable",
-   "url": "https://www.vinted.at/items/11095720358-refroidisseur-ordinateur-portable"
-  },
-  {
-   "buyer_protection": true,
    "extra": "Nintendo · Gut",
    "found_at": "2026-12-05T22:14:43+00:00",
    "id": "11102285322",
@@ -2763,18 +2775,6 @@
    "search": "Nintendo Switch",
    "title": "switch lite",
    "url": "https://www.vinted.at/items/11101142742-switch-lite"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Neu, ohne Etikett",
-   "found_at": "2026-12-05T22:14:43+00:00",
-   "id": "11101918774",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 80.0,
-   "search": "Nintendo Switch",
-   "title": "Cartouche MiG Switch V1 – Compatible Nintendo Switch / OLED / Lite",
-   "url": "https://www.vinted.at/items/11101918774-cartouche-mig-switch-v1-compatible-nintendo-switch-oled-lite"
   },
   {
    "buyer_protection": true,
@@ -2862,6 +2862,18 @@
   },
   {
    "buyer_protection": true,
+   "extra": "Neu, ohne Etikett",
+   "found_at": "2026-12-05T22:14:43+00:00",
+   "id": "11101918774",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 80.0,
+   "search": "Nintendo Switch",
+   "title": "Cartouche MiG Switch V1 – Compatible Nintendo Switch / OLED / Lite",
+   "url": "https://www.vinted.at/items/11101918774-cartouche-mig-switch-v1-compatible-nintendo-switch-oled-lite"
+  },
+  {
+   "buyer_protection": true,
    "extra": "Nintendo · Gut",
    "found_at": "2026-12-05T17:15:47+00:00",
    "id": "11084186065",
@@ -2883,6 +2895,18 @@
    "search": "Nintendo Switch",
    "title": "nintendo switch lite grigia",
    "url": "https://www.vinted.at/items/11080697874-nintendo-switch-lite-grigia"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Nintendo · Gut",
+   "found_at": "2026-12-06T01:53:20+00:00",
+   "id": "11080381828",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 80.0,
+   "search": "Nintendo Switch",
+   "title": "Nintendo Switch Lite Koralle mit Schutzhülle",
+   "url": "https://www.vinted.at/items/11080381828-nintendo-switch-lite-koralle-mit-schutzhulle"
   },
   {
    "buyer_protection": true,
@@ -2919,30 +2943,6 @@
    "search": "Einhell",
    "title": "Caricabatterie nuovo",
    "url": "https://www.vinted.at/items/11101302868-caricabatterie-nuovo"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Einhell · Neu, mit Etikett",
-   "found_at": "2026-12-05T20:34:50+00:00",
-   "id": "11101101121",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 25.0,
-   "search": "Einhell",
-   "title": "Einhell PXC starter kit",
-   "url": "https://www.vinted.at/items/11101101121-einhell-pxc-starter-kit"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Sehr gut",
-   "found_at": "2026-12-05T22:14:43+00:00",
-   "id": "11102009559",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 39.99,
-   "search": "Einhell",
-   "title": "Batteria compatibile con einhell",
-   "url": "https://www.vinted.at/items/11102009559-batteria-compatibile-con-einhell"
   },
   {
    "buyer_protection": true,
@@ -2984,6 +2984,18 @@
    "buyer_protection": true,
    "extra": "Einhell · Neu, mit Etikett",
    "found_at": "2026-12-05T20:34:50+00:00",
+   "id": "11101101121",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 25.0,
+   "search": "Einhell",
+   "title": "Einhell PXC starter kit",
+   "url": "https://www.vinted.at/items/11101101121-einhell-pxc-starter-kit"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Einhell · Neu, mit Etikett",
+   "found_at": "2026-12-05T20:34:50+00:00",
    "id": "11098365724",
    "paylivery": false,
    "platform": "vinted",
@@ -3003,18 +3015,6 @@
    "search": "Einhell",
    "title": "Trapano avvitatore einhell",
    "url": "https://www.vinted.at/items/11097780352-trapano-avvitatore-einhell"
-  },
-  {
-   "buyer_protection": true,
-   "extra": "Einhell · Gut",
-   "found_at": "2026-12-05T19:45:35+00:00",
-   "id": "11100017990",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 30.0,
-   "search": "Einhell",
-   "title": "Einhell Wekzeugkoffer",
-   "url": "https://www.vinted.at/items/11100017990-einhell-wekzeugkoffer"
   },
   {
    "buyer_protection": true,
@@ -3054,18 +3054,6 @@
   },
   {
    "buyer_protection": true,
-   "extra": "Einhell · 18–24 Monate / 86 · Neu, mit Etikett",
-   "found_at": "2026-12-05T18:53:34+00:00",
-   "id": "11076510915",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 9.0,
-   "search": "Einhell",
-   "title": "Kinder Akku Bohrschrauber",
-   "url": "https://www.vinted.at/items/11076510915-kinder-akku-bohrschrauber"
-  },
-  {
-   "buyer_protection": true,
    "extra": "Einhell · Gut",
    "found_at": "2026-12-05T13:53:51+00:00",
    "id": "11095156786",
@@ -3087,6 +3075,30 @@
    "search": "Einhell",
    "title": "Sparachiodi elettrica varie velocità",
    "url": "https://www.vinted.at/items/11094523227-sparachiodi-elettrica-varie-velocita"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Einhell · Gut",
+   "found_at": "2026-12-05T19:45:35+00:00",
+   "id": "11100017990",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 30.0,
+   "search": "Einhell",
+   "title": "Einhell Wekzeugkoffer",
+   "url": "https://www.vinted.at/items/11100017990-einhell-wekzeugkoffer"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Einhell · 18–24 Monate / 86 · Neu, mit Etikett",
+   "found_at": "2026-12-05T18:53:34+00:00",
+   "id": "11076510915",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 9.0,
+   "search": "Einhell",
+   "title": "Kinder Akku Bohrschrauber",
+   "url": "https://www.vinted.at/items/11076510915-kinder-akku-bohrschrauber"
   },
   {
    "buyer_protection": true,
@@ -3114,18 +3126,6 @@
   },
   {
    "buyer_protection": true,
-   "extra": "Einhell · Sehr gut",
-   "found_at": "2026-12-05T17:15:47+00:00",
-   "id": "11097947965",
-   "paylivery": false,
-   "platform": "vinted",
-   "price": 30.0,
-   "search": "Einhell",
-   "title": "Chiodatrice e graffettatrice pneumatica Einhell TC-PN 50 con valigetta",
-   "url": "https://www.vinted.at/items/11097947965-chiodatrice-e-graffettatrice-pneumatica-einhell-tc-pn-50-con-valigetta"
-  },
-  {
-   "buyer_protection": true,
    "extra": "Einhell · Neu, mit Etikett",
    "found_at": "2026-12-05T08:08:04+00:00",
    "id": "11091664148",
@@ -3135,6 +3135,18 @@
    "search": "Einhell",
    "title": "Akku Bohrschrauber, Neu & OVP",
    "url": "https://www.vinted.at/items/11091664148-akku-bohrschrauber-neu-ovp"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Einhell · Sehr gut",
+   "found_at": "2026-12-05T17:15:47+00:00",
+   "id": "11097947965",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 30.0,
+   "search": "Einhell",
+   "title": "Chiodatrice e graffettatrice pneumatica Einhell TC-PN 50 con valigetta",
+   "url": "https://www.vinted.at/items/11097947965-chiodatrice-e-graffettatrice-pneumatica-einhell-tc-pn-50-con-valigetta"
   },
   {
    "buyer_protection": true,
@@ -3171,6 +3183,18 @@
    "search": "Einhell",
    "title": "Kit de 66 embouts de précision Einhell - Neuf",
    "url": "https://www.vinted.at/items/11096407810-kit-de-66-embouts-de-precision-einhell-neuf"
+  },
+  {
+   "buyer_protection": true,
+   "extra": "Sehr gut",
+   "found_at": "2026-12-05T22:14:43+00:00",
+   "id": "11102009559",
+   "paylivery": false,
+   "platform": "vinted",
+   "price": 39.99,
+   "search": "Einhell",
+   "title": "Batteria compatibile con einhell",
+   "url": "https://www.vinted.at/items/11102009559-batteria-compatibile-con-einhell"
   }
  ],
  "seen": {
@@ -4367,16 +4391,6 @@
    "11102748032"
   ],
   "vinted:Game Boy": [
-   "11055615132",
-   "11055591579",
-   "11055526109",
-   "11055527170",
-   "11055470802",
-   "11055458616",
-   "11055456268",
-   "11055405150",
-   "11042655292",
-   "11055371822",
    "11055348307",
    "11055316896",
    "11055312064",
@@ -7366,34 +7380,20 @@
    "11103061546",
    "11103086678",
    "11103078721",
-   "11103056887"
+   "11103056887",
+   "11103610306",
+   "11103510380",
+   "11103476209",
+   "11103462831",
+   "11103312366",
+   "11103699173",
+   "11103552236",
+   "11103512735",
+   "11103311961",
+   "11098117182"
   ],
   "vinted:Nintendo Konsolen": [],
   "vinted:Nintendo Switch": [
-   "11007812688",
-   "11007803644",
-   "11002883600",
-   "11007458852",
-   "11007788278",
-   "11007583943",
-   "11007774649",
-   "11007768978",
-   "11007636833",
-   "11007759459",
-   "11007618127",
-   "11007748891",
-   "11007728527",
-   "11007719492",
-   "11002900569",
-   "11007665920",
-   "11007509013",
-   "11007654717",
-   "11002896889",
-   "11007567397",
-   "11006998038",
-   "11007377112",
-   "10995525745",
-   "11008481107",
    "11008469154",
    "11006710548",
    "11006736336",
@@ -10369,7 +10369,31 @@
    "11103056475",
    "11103194111",
    "11103190171",
-   "11103042839"
+   "11103042839",
+   "11103699173",
+   "11103619525",
+   "11103616520",
+   "11103614631",
+   "11103612490",
+   "11103610215",
+   "11103607776",
+   "11103605638",
+   "11103598542",
+   "11103596480",
+   "11103592332",
+   "11103512735",
+   "11103568399",
+   "11103538771",
+   "11103508283",
+   "11103499311",
+   "11103495738",
+   "11103492027",
+   "11103481522",
+   "11103473966",
+   "11103455402",
+   "11103451798",
+   "11103448504",
+   "11103439832"
   ],
   "willhaben:Einhell": [
    "1600611078",
