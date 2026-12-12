@@ -39,7 +39,11 @@
         "Einhell"
       ],
       "category_path": "",
-      "title_contains_any": [],
+      "title_contains_any": [
+        "defekt",
+        "keine Funktion",
+        "kaputt"
+      ],
       "exclude": [],
       "min_price": null,
       "max_price": 40
