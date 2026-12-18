@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 1,
+  "vinted": 2,
   "willhaben": 0
  },
  "initialized": [
@@ -56,18 +56,6 @@
    "buyer_protection": false,
    "extra": "Wien, 10. Bezirk, Favoriten",
    "found_at": "2026-12-16T15:09:27+00:00",
-   "id": "2144567613",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 55.0,
-   "search": "Game Boy",
-   "title": "GBA Paket: Mario Party Advance, Mario Golf Advance Tour, Yu-Gi-Oh! Tag des Duellanten, Asterix & Obelix",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gba-paket-mario-party-advance-mario-golf-advance-tour-yu-gi-oh-tag-des-duellanten-asterix-obelix-2144567613/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 10. Bezirk, Favoriten",
-   "found_at": "2026-12-16T15:09:27+00:00",
    "id": "1151456570",
    "paylivery": true,
    "platform": "willhaben",
@@ -111,18 +99,6 @@
    "search": "Game Boy",
    "title": "Phantasy Star Collection (SEGA) - Game Boy Advance (Original PAL)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/phantasy-star-collection-sega-game-boy-advance-original-pal-1885265086/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 10. Bezirk, Favoriten",
-   "found_at": "2026-12-16T15:09:27+00:00",
-   "id": "1962215747",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 25.0,
-   "search": "Game Boy",
-   "title": "Mario & Luigi: Superstar Saga - Game Boy Advance (Original PAL)",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mario-luigi-superstar-saga-game-boy-advance-original-pal-1962215747/"
   },
   {
    "buyer_protection": false,
@@ -347,7 +323,7 @@
    "id": "1949922822",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 30.0,
+   "price": 28.0,
    "search": "Game Boy",
    "title": "Nintendo DS Set",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-set-1949922822/"
@@ -443,7 +419,7 @@
    "id": "1861533634",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 54.0,
+   "price": 59.0,
    "search": "Game Boy",
    "title": "Game Boy Pocket",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-pocket-1861533634/"
@@ -726,18 +702,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wien, 03. Bezirk, Landstraße",
-   "found_at": "2026-12-15T22:12:02+00:00",
-   "id": "2087195547",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 40.0,
-   "search": "Game Boy",
-   "title": "Spielekonsole Emulator mit zusätzlichem Controller",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/spielekonsole-emulator-mit-zusaetzlichem-controller-2087195547/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Ebensee",
    "found_at": "2026-12-15T22:12:02+00:00",
    "id": "2077234260",
@@ -887,7 +851,7 @@
    "id": "1603762279",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 50.0,
+   "price": 45.0,
    "search": "Game Boy",
    "title": "GB 350 Handheld Gaming Konsole OVP",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gb-350-handheld-gaming-konsole-ovp-1603762279/"
@@ -9947,7 +9911,12 @@
    "1206987661",
    "1677131564",
    "1231361267",
-   "1998181951"
+   "1998181951",
+   "1560413658",
+   "967978177",
+   "1163710942",
+   "2010057378",
+   "1572919616"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11575,7 +11544,8 @@
    "1709309413",
    "1700864359",
    "1853111111",
-   "1366996576"
+   "1366996576",
+   "1907530808"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
