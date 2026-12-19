@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 7,
+  "vinted": 8,
   "willhaben": 0
  },
  "initialized": [
@@ -402,18 +402,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wien, 21. Bezirk, Floridsdorf",
-   "found_at": "2026-11-26T14:45:19+00:00",
-   "id": "1549126178",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 35.0,
-   "search": "Game Boy",
-   "title": "Nintendo Mini Classics - Snoopy Tennis (1998, Sammlerzustand, neuwertig):",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-mini-classics-snoopy-tennis-1998-sammlerzustand-neuwertig-1549126178/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Sankt Oswald bei Freistadt",
    "found_at": "2026-11-26T13:47:36+00:00",
    "id": "1861533634",
@@ -675,6 +663,30 @@
    "search": "Game Boy",
    "title": "Game Boy Advance:",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-1061358260/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Schwechat",
+   "found_at": "2026-12-19T20:30:19+00:00",
+   "id": "1996401414",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Gameboy Color - Reservoir Rat",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-reservoir-rat-1996401414/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 21. Bezirk, Floridsdorf",
+   "found_at": "2026-12-19T20:30:19+00:00",
+   "id": "1253934278",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 45.0,
+   "search": "Game Boy",
+   "title": "Sammlerstück - wie neu: Nintendo Mini Classics Snoopy Tennis (1998) Game & Watch Schlüsselanhänger mit Uhrfunktion:",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sammlerstueck-wie-neu-nintendo-mini-classics-snoopy-tennis-1998-game-watch-schluesselanhaenger-mit-uhrfunktion-1253934278/"
   },
   {
    "buyer_protection": false,
@@ -9912,7 +9924,8 @@
    "1966903367",
    "1034967640",
    "2025155493",
-   "1150924392"
+   "1150924392",
+   "2009861240"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10860,7 +10873,9 @@
    "1703042846",
    "1079751269",
    "1645818771",
-   "1547463538"
+   "1547463538",
+   "1996401414",
+   "1253934278"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11545,7 +11560,9 @@
    "1853111111",
    "1366996576",
    "1907530808",
-   "2138144350"
+   "2138144350",
+   "2098415678",
+   "2065322570"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
