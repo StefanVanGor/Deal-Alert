@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 8,
+  "vinted": 9,
   "willhaben": 0
  },
  "initialized": [
@@ -1263,6 +1263,18 @@
    "search": "Nintendo Switch",
    "title": "Switch Lite",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/switch-lite-2082735148/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 19. Bezirk, Döbling",
+   "found_at": "2026-12-19T23:26:25+00:00",
+   "id": "1687348164",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 80.0,
+   "search": "Nintendo Switch",
+   "title": "Switch Lite inkl. Hülle",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/switch-lite-inkl-huelle-1687348164/"
   }
  ],
  "seen": {
@@ -9925,7 +9937,8 @@
    "1034967640",
    "2025155493",
    "1150924392",
-   "2009861240"
+   "2009861240",
+   "791954077"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11562,7 +11575,8 @@
    "1907530808",
    "2138144350",
    "2098415678",
-   "2065322570"
+   "2065322570",
+   "1687348164"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
