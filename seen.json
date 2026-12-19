@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 5,
+  "vinted": 6,
   "willhaben": 0
  },
  "initialized": [
@@ -678,6 +678,42 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Wien, 14. Bezirk, Penzing",
+   "found_at": "2026-12-19T13:06:58+00:00",
+   "id": "1079751269",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Gameboy Advance Yoshi's Island",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-advance-yoshis-island-1079751269/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 21. Bezirk, Floridsdorf",
+   "found_at": "2026-12-19T13:06:58+00:00",
+   "id": "1645818771",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Gameboy Color",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1645818771/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Außer-Wiesenbach",
+   "found_at": "2026-12-19T13:06:58+00:00",
+   "id": "1547463538",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 40.0,
+   "search": "Game Boy",
+   "title": "Gameboy Classic",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-classic-1547463538/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Thalheim bei Wels",
    "found_at": "2026-12-17T22:49:42+00:00",
    "id": "1496186218",
@@ -791,7 +827,7 @@
    "id": "1696596030",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 60.0,
+   "price": 55.0,
    "search": "Game Boy",
    "title": "Gameboy Advanced Nintendo",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-advanced-nintendo-1696596030/"
@@ -9875,7 +9911,17 @@
    "1299860555",
    "1265870690",
    "1461964838",
-   "2098157450"
+   "2098157450",
+   "1817112719",
+   "1571042858",
+   "1813606984",
+   "1041192736",
+   "1236271965",
+   "1759051490",
+   "1338158851",
+   "1761366193",
+   "863503600",
+   "1966903367"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10820,7 +10866,10 @@
    "1517790839",
    "1496186218",
    "2073657849",
-   "1703042846"
+   "1703042846",
+   "1079751269",
+   "1645818771",
+   "1547463538"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11504,7 +11553,8 @@
    "1700864359",
    "1853111111",
    "1366996576",
-   "1907530808"
+   "1907530808",
+   "2138144350"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
