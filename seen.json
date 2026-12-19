@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 6,
+  "vinted": 7,
   "willhaben": 0
  },
  "initialized": [
@@ -687,18 +687,6 @@
    "search": "Game Boy",
    "title": "Gameboy Advance Yoshi's Island",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-advance-yoshis-island-1079751269/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 21. Bezirk, Floridsdorf",
-   "found_at": "2026-12-19T13:06:58+00:00",
-   "id": "1645818771",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 50.0,
-   "search": "Game Boy",
-   "title": "Gameboy Color",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1645818771/"
   },
   {
    "buyer_protection": false,
@@ -9921,7 +9909,10 @@
    "1338158851",
    "1761366193",
    "863503600",
-   "1966903367"
+   "1966903367",
+   "1034967640",
+   "2025155493",
+   "1150924392"
   ],
   "willhaben:Game Boy": [
    "1922559368",
