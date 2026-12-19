@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 4,
+  "vinted": 5,
   "willhaben": 0
  },
  "initialized": [
@@ -678,18 +678,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wien, 22. Bezirk, Donaustadt",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1738524730",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 49.0,
-   "search": "Game Boy",
-   "title": "Nintendo Game Boy Pocket - Silber",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-game-boy-pocket-silber-1738524730/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Thalheim bei Wels",
    "found_at": "2026-12-17T22:49:42+00:00",
    "id": "1496186218",
@@ -1170,30 +1158,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Schwechat",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1007566548",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Gameboy Color - Reservoir Rat",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-reservoir-rat-1007566548/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 14. Bezirk, Penzing",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1978374811",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 50.0,
-   "search": "Game Boy",
-   "title": "Gameboy Advance Yoshi's Island",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-advance-yoshis-island-1978374811/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Wien, 20. Bezirk, Brigittenau",
    "found_at": "2026-12-18T14:20:08+00:00",
    "id": "1703042846",
@@ -1251,18 +1215,6 @@
    "search": "Game Boy",
    "title": "DS Lite schwarz, oberes Display defekt",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ds-lite-schwarz-oberes-display-defekt-1575032871/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 16. Bezirk, Ottakring",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "2070563852",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 38.0,
-   "search": "Game Boy",
-   "title": "Spielmodul Adapter - 64 GB für Nintendo 2DS / New 2DS / 3DS / New 3DS",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/spielmodul-adapter-64-gb-fuer-nintendo-2ds-new-2ds-3ds-new-3ds-2070563852/"
   },
   {
    "buyer_protection": false,
@@ -9920,7 +9872,10 @@
    "1713798465",
    "1316718624",
    "1466234787",
-   "1299860555"
+   "1299860555",
+   "1265870690",
+   "1461964838",
+   "2098157450"
   ],
   "willhaben:Game Boy": [
    "1922559368",
