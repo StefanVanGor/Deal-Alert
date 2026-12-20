@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 11,
+  "vinted": 12,
   "willhaben": 0
  },
  "initialized": [
@@ -903,6 +903,18 @@
    "search": "Game Boy",
    "title": "Pokemon Gameboy Tasche",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pokemon-gameboy-tasche-1744221376/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Dietersdorf",
+   "found_at": "2026-12-20T14:35:31+00:00",
+   "id": "1737006445",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 60.0,
+   "search": "Game Boy",
+   "title": "Gameboy Color",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1737006445/"
   },
   {
    "buyer_protection": false,
@@ -9906,7 +9918,21 @@
    "1701774116",
    "1742817035",
    "1631810525",
-   "1765817092"
+   "1765817092",
+   "1951048868",
+   "1417409789",
+   "1775941988",
+   "960298819",
+   "1743597051",
+   "870505193",
+   "1204418775",
+   "922795082",
+   "1671654495",
+   "1576950073",
+   "1508513746",
+   "1914595206",
+   "1974448539",
+   "969087816"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10859,7 +10885,8 @@
    "1253934278",
    "938885171",
    "968994203",
-   "1182241814"
+   "1182241814",
+   "1737006445"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11549,7 +11576,13 @@
    "2065322570",
    "1687348164",
    "1775023226",
-   "1663512596"
+   "1663512596",
+   "1784485842",
+   "864721315",
+   "891996690",
+   "1845448611",
+   "1834254264",
+   "886055823"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
