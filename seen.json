@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 9,
+  "vinted": 10,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,30 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 10. Bezirk, Favoriten",
+   "found_at": "2026-12-20T02:08:52+00:00",
+   "id": "938885171",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 35.0,
+   "search": "Game Boy",
+   "title": "NES Classics: Zelda II - The Adventure of Link - Game Boy Advance (GBA) - Original PAL (AGB-FLBP-EUR)",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nes-classics-zelda-ii-the-adventure-of-link-game-boy-advance-gba-original-pal-agb-flbp-eur-938885171/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 10. Bezirk, Favoriten",
+   "found_at": "2026-12-20T02:08:52+00:00",
+   "id": "968994203",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 25.0,
+   "search": "Game Boy",
+   "title": "Final Fantasy IV Advance - Game Boy Advance (GBA) - Original PAL (AGB-BZ4P-EUR)",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/final-fantasy-iv-advance-game-boy-advance-gba-original-pal-agb-bz4p-eur-968994203/"
+  },
   {
    "buyer_protection": false,
    "extra": "Wien, 10. Bezirk, Favoriten",
@@ -10888,7 +10912,9 @@
    "1645818771",
    "1547463538",
    "1996401414",
-   "1253934278"
+   "1253934278",
+   "938885171",
+   "968994203"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
