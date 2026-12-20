@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 10,
+  "vinted": 11,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,18 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Schwechat",
+   "found_at": "2026-12-20T08:12:59+00:00",
+   "id": "1182241814",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Game Boy Advance:",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-1182241814/"
+  },
   {
    "buyer_protection": false,
    "extra": "Wien, 10. Bezirk, Favoriten",
@@ -654,42 +666,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Linz",
-   "found_at": "2026-11-17T06:37:51+00:00",
-   "id": "1128963228",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 30.0,
-   "search": "Game Boy",
-   "title": "Originales Ladegerät für den Game Boy Advance SP",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/originales-ladegeraet-fuer-den-game-boy-advance-sp-1128963228/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Salzburg",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "2096254365",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Harry Potter und die Kammer des Schreckens - Game Boy Color (Original)",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/harry-potter-und-die-kammer-des-schreckens-game-boy-color-original-2096254365/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Schwechat",
-   "found_at": "2026-12-15T02:38:40+00:00",
-   "id": "1061358260",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Game Boy Advance:",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-1061358260/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Schwechat",
    "found_at": "2026-12-19T20:30:19+00:00",
    "id": "1996401414",
@@ -723,18 +699,6 @@
    "search": "Game Boy",
    "title": "Gameboy Advance Yoshi's Island",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-advance-yoshis-island-1079751269/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Außer-Wiesenbach",
-   "found_at": "2026-12-19T13:06:58+00:00",
-   "id": "1547463538",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 40.0,
-   "search": "Game Boy",
-   "title": "Gameboy Classic",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-classic-1547463538/"
   },
   {
    "buyer_protection": false,
@@ -1191,30 +1155,6 @@
    "search": "Game Boy",
    "title": "Gameboy transparente hülle",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-transparente-huelle-1831601885/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Liezen",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1487687770",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 25.0,
-   "search": "Game Boy",
-   "title": "Spielekonsole Zubehör: Lupe mit Licht",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/spielekonsole-zubehoer-lupe-mit-licht-1487687770/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Böheimkirchen",
-   "found_at": "2026-11-17T06:37:51+00:00",
-   "id": "899319839",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 35.0,
-   "search": "Game Boy",
-   "title": "New Pokemon Snap Nintendo Switch",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/new-pokemon-snap-nintendo-switch-899319839/"
   },
   {
    "buyer_protection": false,
@@ -9962,7 +9902,11 @@
    "2025155493",
    "1150924392",
    "2009861240",
-   "791954077"
+   "791954077",
+   "1701774116",
+   "1742817035",
+   "1631810525",
+   "1765817092"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10914,7 +10858,8 @@
    "1996401414",
    "1253934278",
    "938885171",
-   "968994203"
+   "968994203",
+   "1182241814"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11602,7 +11547,9 @@
    "2138144350",
    "2098415678",
    "2065322570",
-   "1687348164"
+   "1687348164",
+   "1775023226",
+   "1663512596"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
