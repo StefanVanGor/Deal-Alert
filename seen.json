@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 12,
+  "vinted": 13,
   "willhaben": 0
  },
  "initialized": [
@@ -1227,18 +1227,6 @@
    "search": "Game Boy",
    "title": "DS Lite schwarz, oberes Display defekt",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ds-lite-schwarz-oberes-display-defekt-1575032871/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Dürnkrut",
-   "found_at": "2026-12-13T02:23:43+00:00",
-   "id": "2082735148",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 80.0,
-   "search": "Nintendo Switch",
-   "title": "Switch Lite",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/switch-lite-2082735148/"
   },
   {
    "buyer_protection": false,
@@ -9932,7 +9920,10 @@
    "1508513746",
    "1914595206",
    "1974448539",
-   "969087816"
+   "969087816",
+   "2010935484",
+   "918733666",
+   "2065920488"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11582,7 +11573,9 @@
    "891996690",
    "1845448611",
    "1834254264",
-   "886055823"
+   "886055823",
+   "1745121095",
+   "1523538470"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
