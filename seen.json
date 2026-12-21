@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 15,
+  "vinted": 16,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,18 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Zellerndorf",
+   "found_at": "2026-12-21T07:17:40+00:00",
+   "id": "2072730620",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 25.0,
+   "search": "Game Boy",
+   "title": "Gameboy Color Bedienungsanleitung",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-bedienungsanleitung-2072730620/"
+  },
   {
    "buyer_protection": false,
    "extra": "Großraming",
@@ -666,30 +678,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wien, 05. Bezirk, Margareten",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "976957019",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Game Child",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-child-976957019/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Zellerndorf",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1914425274",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 25.0,
-   "search": "Game Boy",
-   "title": "Gameboy Color Bedienungsanleitung",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-bedienungsanleitung-1914425274/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Schwechat",
    "found_at": "2026-12-19T20:30:19+00:00",
    "id": "1996401414",
@@ -1239,18 +1227,6 @@
    "search": "Game Boy",
    "title": "Anbernic RG351P Schwarz inkl. Original-Tasche & WLAN-Dongle (Ohne SD-Karte)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anbernic-rg351p-schwarz-inkl-original-tasche-wlan-dongle-ohne-sd-karte-987038879/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Stockerau",
-   "found_at": "2026-11-17T06:37:51+00:00",
-   "id": "1575032871",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 50.0,
-   "search": "Game Boy",
-   "title": "DS Lite schwarz, oberes Display defekt",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ds-lite-schwarz-oberes-display-defekt-1575032871/"
   }
  ],
  "seen": {
@@ -9940,7 +9916,12 @@
    "1332039273",
    "1159652909",
    "2122653757",
-   "1433763529"
+   "1433763529",
+   "1796083560",
+   "826630730",
+   "1866520804",
+   "1803252957",
+   "1400744206"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10896,7 +10877,8 @@
    "1182241814",
    "1737006445",
    "1987148869",
-   "1341305188"
+   "1341305188",
+   "2072730620"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
