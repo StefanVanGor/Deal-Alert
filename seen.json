@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 16,
+  "vinted": 17,
   "willhaben": 0
  },
  "initialized": [
@@ -241,7 +241,7 @@
    "platform": "willhaben",
    "price": 45.0,
    "search": "Game Boy",
-   "title": "Anbernic RG35XX SP Retro-Handheld grau - voll funktionsfähig",
+   "title": "(reserviert) Anbernic RG35XX SP Retro-Handheld grau - voll funktionsfähig",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anbernic-rg35xx-sp-retro-handheld-grau-voll-funktionsfaehig-2143074092/"
   },
   {
@@ -675,6 +675,18 @@
    "search": "Game Boy",
    "title": "Game Boy Tasche Vintage",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-tasche-vintage-2033695450/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Graz",
+   "found_at": "2026-12-21T16:57:49+00:00",
+   "id": "957172430",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 40.0,
+   "search": "Game Boy",
+   "title": "Gameboy Color mario&joshi in Ovp",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-mario-joshi-in-ovp-957172430/"
   },
   {
    "buyer_protection": false,
@@ -1227,6 +1239,18 @@
    "search": "Game Boy",
    "title": "Anbernic RG351P Schwarz inkl. Original-Tasche & WLAN-Dongle (Ohne SD-Karte)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anbernic-rg351p-schwarz-inkl-original-tasche-wlan-dongle-ohne-sd-karte-987038879/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Linz",
+   "found_at": "2026-12-21T16:57:49+00:00",
+   "id": "960528718",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 39.0,
+   "search": "Nintendo Switch",
+   "title": "Nintendo switch Lite ! Kaputt!",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-switch-lite-kaputt-960528718/"
   }
  ],
  "seen": {
@@ -9921,7 +9945,18 @@
    "826630730",
    "1866520804",
    "1803252957",
-   "1400744206"
+   "1400744206",
+   "1693279920",
+   "1608176056",
+   "1697671956",
+   "1522571419",
+   "1393679844",
+   "1693677749",
+   "1941869138",
+   "1564225840",
+   "1707767134",
+   "1520085365",
+   "1993176306"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10878,7 +10913,8 @@
    "1737006445",
    "1987148869",
    "1341305188",
-   "2072730620"
+   "2072730620",
+   "957172430"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11577,7 +11613,10 @@
    "886055823",
    "1745121095",
    "1523538470",
-   "895855960"
+   "895855960",
+   "1859265398",
+   "942610161",
+   "960528718"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
