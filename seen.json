@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 17,
+  "vinted": 18,
   "willhaben": 0
  },
  "initialized": [
@@ -51,6 +51,18 @@
    "search": "Game Boy",
    "title": "Nitendo Spiele Alt",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nitendo-spiele-alt-1987148869/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Altheim",
+   "found_at": "2026-12-21T23:31:40+00:00",
+   "id": "1786361391",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Game Boy SP",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-sp-1786361391/"
   },
   {
    "buyer_protection": false,
@@ -834,18 +846,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Judenau",
-   "found_at": "2026-12-17T01:07:07+00:00",
-   "id": "1696596030",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 55.0,
-   "search": "Game Boy",
-   "title": "Gameboy Advanced Nintendo",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-advanced-nintendo-1696596030/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Wien, 21. Bezirk, Floridsdorf",
    "found_at": "2026-12-17T07:12:19+00:00",
    "id": "1517790839",
@@ -1239,18 +1239,6 @@
    "search": "Game Boy",
    "title": "Anbernic RG351P Schwarz inkl. Original-Tasche & WLAN-Dongle (Ohne SD-Karte)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anbernic-rg351p-schwarz-inkl-original-tasche-wlan-dongle-ohne-sd-karte-987038879/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Linz",
-   "found_at": "2026-12-21T16:57:49+00:00",
-   "id": "960528718",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 39.0,
-   "search": "Nintendo Switch",
-   "title": "Nintendo switch Lite ! Kaputt!",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-switch-lite-kaputt-960528718/"
   }
  ],
  "seen": {
@@ -9956,7 +9944,13 @@
    "1564225840",
    "1707767134",
    "1520085365",
-   "1993176306"
+   "1993176306",
+   "1371528515",
+   "938462022",
+   "1471531744",
+   "1501521851",
+   "1822180010",
+   "1803557079"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10914,7 +10908,8 @@
    "1987148869",
    "1341305188",
    "2072730620",
-   "957172430"
+   "957172430",
+   "1786361391"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
