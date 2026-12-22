@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 18,
+  "vinted": 19,
   "willhaben": 0
  },
  "initialized": [
@@ -1203,6 +1203,18 @@
    "search": "Game Boy",
    "title": "GBA Spiel: Mario Golf Advance Tour (CIB)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gba-spiel-mario-golf-advance-tour-cib-1703042846/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Linz",
+   "found_at": "2026-12-22T04:07:33+00:00",
+   "id": "1292592071",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 55.0,
+   "search": "Game Boy",
+   "title": "Nintendo DSi mit rare Zelda Spiel",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-dsi-mit-rare-zelda-spiel-1292592071/"
   },
   {
    "buyer_protection": false,
@@ -10909,7 +10921,8 @@
    "1341305188",
    "2072730620",
    "957172430",
-   "1786361391"
+   "1786361391",
+   "1292592071"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
