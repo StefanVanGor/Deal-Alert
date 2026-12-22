@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 20,
+  "vinted": 21,
   "willhaben": 0
  },
  "initialized": [
@@ -690,6 +690,30 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Völs",
+   "found_at": "2026-12-22T18:14:05+00:00",
+   "id": "1603138842",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 25.0,
+   "search": "Game Boy",
+   "title": "Gameboy QSS",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-qss-1603138842/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Neudörfl",
+   "found_at": "2026-12-22T18:14:05+00:00",
+   "id": "1119087064",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Nintendo Gameboy color - Pokemon",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-pokemon-1119087064/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Graz",
    "found_at": "2026-12-21T16:57:49+00:00",
    "id": "957172430",
@@ -771,18 +795,6 @@
    "search": "Game Boy",
    "title": "Donkey Kong Country 1, 2, 3 - komplette Reihe für SNES - SNES Spiele",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/donkey-kong-country-1-2-3-komplette-reihe-fuer-snes-snes-spiele-957899054/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 22. Bezirk, Donaustadt",
-   "found_at": "2026-12-15T02:38:40+00:00",
-   "id": "1110054874",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 56.0,
-   "search": "Game Boy",
-   "title": "Mario Kart: Super Circuit",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mario-kart-super-circuit-1110054874/"
   },
   {
    "buyer_protection": false,
@@ -882,18 +894,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wien, 22. Bezirk, Donaustadt",
-   "found_at": "2026-12-11T03:56:18+00:00",
-   "id": "1603762279",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 45.0,
-   "search": "Game Boy",
-   "title": "GB 350 Handheld Gaming Konsole OVP",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gb-350-handheld-gaming-konsole-ovp-1603762279/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Perg",
    "found_at": "2026-12-07T15:48:25+00:00",
    "id": "968449111",
@@ -918,6 +918,18 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Gams bei Hieflau",
+   "found_at": "2026-12-22T18:14:05+00:00",
+   "id": "1182773652",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 60.0,
+   "search": "Game Boy",
+   "title": "Gameboy Color Transparent",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-transparent-1182773652/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Gunskirchen",
    "found_at": "2026-11-30T12:24:11+00:00",
    "id": "1744221376",
@@ -935,7 +947,7 @@
    "id": "1737006445",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 60.0,
+   "price": 55.0,
    "search": "Game Boy",
    "title": "Gameboy Color",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1737006445/"
@@ -1059,6 +1071,18 @@
    "search": "Game Boy",
    "title": "(reserviert) Saitek Gameboy Booster Boy",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/saitek-gameboy-booster-boy-1046836457/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Dietersdorf",
+   "found_at": "2026-12-22T18:14:05+00:00",
+   "id": "1311367995",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 55.0,
+   "search": "Game Boy",
+   "title": "Gameboy Color",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1311367995/"
   },
   {
    "buyer_protection": false,
@@ -1211,7 +1235,7 @@
    "id": "1292592071",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 55.0,
+   "price": 50.0,
    "search": "Game Boy",
    "title": "Nintendo DSi mit rare Zelda Spiel",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-dsi-mit-rare-zelda-spiel-1292592071/"
@@ -9969,7 +9993,13 @@
    "1957635809",
    "1902450018",
    "1272379494",
-   "1206067551"
+   "1206067551",
+   "1675578343",
+   "908381057",
+   "1129756646",
+   "1385668321",
+   "1783678440",
+   "2134099162"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10929,7 +10959,11 @@
    "2072730620",
    "957172430",
    "1786361391",
-   "1292592071"
+   "1292592071",
+   "1603138842",
+   "1119087064",
+   "1182773652",
+   "1311367995"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
