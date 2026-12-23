@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 25,
+  "vinted": 26,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,18 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Kremsmünster",
+   "found_at": "2026-12-23T22:07:44+00:00",
+   "id": "800150508",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 60.0,
+   "search": "Game Boy",
+   "title": "Game Boy Color Atomic Purple CGB-001",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-color-atomic-purple-cgb-001-800150508/"
+  },
   {
    "buyer_protection": false,
    "extra": "Zellerndorf",
@@ -1191,18 +1203,6 @@
    "search": "Game Boy",
    "title": "GBA Spiel: Mario Golf Advance Tour (CIB)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gba-spiel-mario-golf-advance-tour-cib-1703042846/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Linz",
-   "found_at": "2026-12-22T04:07:33+00:00",
-   "id": "1292592071",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 50.0,
-   "search": "Game Boy",
-   "title": "Nintendo DSi mit rare Zelda Spiel",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-dsi-mit-rare-zelda-spiel-1292592071/"
   },
   {
    "buyer_protection": false,
@@ -9975,7 +9975,11 @@
    "1773035994",
    "1379515777",
    "2101716988",
-   "1357426444"
+   "1357426444",
+   "1604222953",
+   "1776106124",
+   "2048302880",
+   "1678022500"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10940,7 +10944,8 @@
    "1119087064",
    "1182773652",
    "1311367995",
-   "2051368683"
+   "2051368683",
+   "800150508"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
