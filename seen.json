@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 23,
+  "vinted": 24,
   "willhaben": 0
  },
  "initialized": [
@@ -147,18 +147,6 @@
    "search": "Game Boy",
    "title": "WarioWare, Inc.: Minigame Mania - Game Boy Advance (Original PAL)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/warioware-inc-minigame-mania-game-boy-advance-original-pal-1843139682/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 10. Bezirk, Favoriten",
-   "found_at": "2026-12-16T15:09:27+00:00",
-   "id": "1453367790",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 35.0,
-   "search": "Game Boy",
-   "title": "NES Classics: The Legend of Zelda - Game Boy Advance (Original PAL)",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nes-classics-the-legend-of-zelda-game-boy-advance-original-pal-1453367790/"
   },
   {
    "buyer_protection": false,
@@ -395,7 +383,7 @@
    "id": "1949922822",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 28.0,
+   "price": 26.0,
    "search": "Game Boy",
    "title": "Nintendo DS Set",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-set-1949922822/"
@@ -687,6 +675,18 @@
    "search": "Game Boy",
    "title": "Game Boy Tasche Vintage",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-tasche-vintage-2033695450/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Siegendorf",
+   "found_at": "2026-12-23T10:35:04+00:00",
+   "id": "2051368683",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Gameboy transparente hülle",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-transparente-huelle-2051368683/"
   },
   {
    "buyer_protection": false,
@@ -1206,18 +1206,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Siegendorf",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1831601885",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Gameboy transparente hülle",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-transparente-huelle-1831601885/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Wien, 20. Bezirk, Brigittenau",
    "found_at": "2026-12-18T14:20:08+00:00",
    "id": "1703042846",
@@ -1254,18 +1242,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Steinberg-Dörfl",
-   "found_at": "2026-12-07T08:25:56+00:00",
-   "id": "1345407277",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 55.0,
-   "search": "Game Boy",
-   "title": "GBA SP",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gba-sp-1345407277/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "St. Martin am Ybbsfelde",
    "found_at": "2026-11-18T17:28:05+00:00",
    "id": "987038879",
@@ -1275,6 +1251,18 @@
    "search": "Game Boy",
    "title": "Anbernic RG351P Schwarz inkl. Original-Tasche & WLAN-Dongle (Ohne SD-Karte)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anbernic-rg351p-schwarz-inkl-original-tasche-wlan-dongle-ohne-sd-karte-987038879/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Graz",
+   "found_at": "2026-12-23T10:35:04+00:00",
+   "id": "1179612786",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Nintendo Switch",
+   "title": "Diverse Nintendo Switch Lite Ersatzteile",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/diverse-nintendo-switch-lite-ersatzteile-1179612786/"
   }
  ],
  "seen": {
@@ -10001,7 +9989,11 @@
    "1783678440",
    "2134099162",
    "1509698625",
-   "1469563981"
+   "1469563981",
+   "1928647274",
+   "1046173626",
+   "1074131574",
+   "893598379"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10965,7 +10957,8 @@
    "1603138842",
    "1119087064",
    "1182773652",
-   "1311367995"
+   "1311367995",
+   "2051368683"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11669,7 +11662,10 @@
    "942610161",
    "960528718",
    "1079708219",
-   "1232876674"
+   "1232876674",
+   "1819895515",
+   "1665560482",
+   "1179612786"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
