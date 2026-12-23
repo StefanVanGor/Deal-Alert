@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 24,
+  "vinted": 25,
   "willhaben": 0
  },
  "initialized": [
@@ -846,18 +846,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Ansfelden",
-   "found_at": "2026-12-14T06:36:06+00:00",
-   "id": "1541071724",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 39.0,
-   "search": "Game Boy",
-   "title": "Nintendo Gameboy Pocket",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-pocket-1541071724/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Wien, 21. Bezirk, Floridsdorf",
    "found_at": "2026-12-17T07:12:19+00:00",
    "id": "1517790839",
@@ -1059,18 +1047,6 @@
    "search": "Game Boy",
    "title": "Retro Spielekonsolen R39 Max",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/retro-spielekonsolen-r39-max-2091046829/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Redlham",
-   "found_at": "2026-11-22T07:25:25+00:00",
-   "id": "1046836457",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 60.0,
-   "search": "Game Boy",
-   "title": "(reserviert) Saitek Gameboy Booster Boy",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/saitek-gameboy-booster-boy-1046836457/"
   },
   {
    "buyer_protection": false,
@@ -9993,7 +9969,13 @@
    "1928647274",
    "1046173626",
    "1074131574",
-   "893598379"
+   "893598379",
+   "917407920",
+   "1232173382",
+   "1773035994",
+   "1379515777",
+   "2101716988",
+   "1357426444"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11665,7 +11647,10 @@
    "1232876674",
    "1819895515",
    "1665560482",
-   "1179612786"
+   "1179612786",
+   "1126902680",
+   "957109595",
+   "1257777444"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
