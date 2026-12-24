@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 28,
+  "vinted": 29,
   "willhaben": 0
  },
  "initialized": [
@@ -851,7 +851,7 @@
    "id": "1517790839",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 60.0,
+   "price": 55.0,
    "search": "Game Boy",
    "title": "Gameboy Color",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1517790839/"
@@ -9948,7 +9948,13 @@
    "1530393737",
    "1591656261",
    "1191068649",
-   "1073541557"
+   "1073541557",
+   "1129542309",
+   "971039895",
+   "1216081773",
+   "1129639678",
+   "1557819659",
+   "838080538"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11627,7 +11633,8 @@
    "957109595",
    "1257777444",
    "1435796485",
-   "797367730"
+   "797367730",
+   "1857004313"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
