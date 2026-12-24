@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 29,
+  "vinted": 30,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,30 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 10. Bezirk, Favoriten",
+   "found_at": "2026-12-24T21:37:11+00:00",
+   "id": "1233409704",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Kingdom Hearts: Chain of Memories (GBA) + Original Anleitung - PAL",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kingdom-hearts-chain-of-memories-gba-original-anleitung-pal-1233409704/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 10. Bezirk, Favoriten",
+   "found_at": "2026-12-24T21:37:11+00:00",
+   "id": "1961934261",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 35.0,
+   "search": "Game Boy",
+   "title": "Pokémon Rote Edition für Nintendo Game Boy (Original Spielmodul) - DMG-APAD-NOE",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pokemon-rote-edition-fuer-nintendo-game-boy-original-spielmodul-dmg-apad-noe-1961934261/"
+  },
   {
    "buyer_protection": false,
    "extra": "Kremsmünster",
@@ -111,18 +135,6 @@
    "search": "Game Boy",
    "title": "Final Fantasy IV Advance - Game Boy Advance (GBA) - Original PAL (AGB-BZ4P-EUR)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/final-fantasy-iv-advance-game-boy-advance-gba-original-pal-agb-bz4p-eur-968994203/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 10. Bezirk, Favoriten",
-   "found_at": "2026-12-18T01:51:56+00:00",
-   "id": "2073657849",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 30.0,
-   "search": "Game Boy",
-   "title": "Kingdom Hearts: Chain of Memories - Original Nintendo Game Boy Advance (GBA) Spiel",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kingdom-hearts-chain-of-memories-original-nintendo-game-boy-advance-gba-spiel-2073657849/"
   },
   {
    "buyer_protection": false,
@@ -9954,7 +9966,8 @@
    "1216081773",
    "1129639678",
    "1557819659",
-   "838080538"
+   "838080538",
+   "899268199"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10921,7 +10934,9 @@
    "1311367995",
    "2051368683",
    "800150508",
-   "941658147"
+   "941658147",
+   "1233409704",
+   "1961934261"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11634,7 +11649,8 @@
    "1257777444",
    "1435796485",
    "797367730",
-   "1857004313"
+   "1857004313",
+   "1129346969"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
