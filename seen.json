@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 27,
+  "vinted": 28,
   "willhaben": 0
  },
  "initialized": [
@@ -678,18 +678,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wels",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "2033695450",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 25.0,
-   "search": "Game Boy",
-   "title": "Game Boy Tasche Vintage",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-tasche-vintage-2033695450/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Siegendorf",
    "found_at": "2026-12-23T10:35:04+00:00",
    "id": "2051368683",
@@ -1170,27 +1158,15 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wien, 23. Bezirk, Liesing",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "947884509",
+   "extra": "St. Martin am Ybbsfelde",
+   "found_at": "2026-12-24T09:26:41+00:00",
+   "id": "941658147",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 30.0,
+   "price": 50.0,
    "search": "Game Boy",
-   "title": "Harry Potter spiel stein der weisen gameboy",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/harry-potter-spiel-stein-der-weisen-gameboy-947884509/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 23. Bezirk, Liesing",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1712992399",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 30.0,
-   "search": "Game Boy",
-   "title": "Bomberman spiel gameboy",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bomberman-spiel-gameboy-1712992399/"
+   "title": "Anbernic RG351P Schwarz inkl. Original-Tasche & WLAN-Dongle (Ohne SD-Karte)",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anbernic-rg351p-schwarz-inkl-original-tasche-wlan-dongle-ohne-sd-karte-941658147/"
   },
   {
    "buyer_protection": false,
@@ -1215,18 +1191,6 @@
    "search": "Game Boy",
    "title": "Nintendo DSL + Stylus + Charger",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-dsl-stylus-charger-1272044024/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "St. Martin am Ybbsfelde",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "987038879",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 50.0,
-   "search": "Game Boy",
-   "title": "Anbernic RG351P Schwarz inkl. Original-Tasche & WLAN-Dongle (Ohne SD-Karte)",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anbernic-rg351p-schwarz-inkl-original-tasche-wlan-dongle-ohne-sd-karte-987038879/"
   },
   {
    "buyer_protection": false,
@@ -9980,7 +9944,11 @@
    "1776106124",
    "2048302880",
    "1678022500",
-   "1542723241"
+   "1542723241",
+   "1530393737",
+   "1591656261",
+   "1191068649",
+   "1073541557"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10946,7 +10914,8 @@
    "1182773652",
    "1311367995",
    "2051368683",
-   "800150508"
+   "800150508",
+   "941658147"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11656,7 +11625,9 @@
    "1179612786",
    "1126902680",
    "957109595",
-   "1257777444"
+   "1257777444",
+   "1435796485",
+   "797367730"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
