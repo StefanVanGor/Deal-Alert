@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 33,
+  "vinted": 34,
   "willhaben": 0
  },
  "initialized": [
@@ -1167,18 +1167,6 @@
    "search": "Game Boy",
    "title": "OVP Cover plate nintendo new 3ds",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ovp-cover-plate-nintendo-new-3ds-1480454447/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "St. Martin am Ybbsfelde",
-   "found_at": "2026-12-24T09:26:41+00:00",
-   "id": "941658147",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 50.0,
-   "search": "Game Boy",
-   "title": "Anbernic RG351P Schwarz inkl. Original-Tasche & WLAN-Dongle (Ohne SD-Karte)",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anbernic-rg351p-schwarz-inkl-original-tasche-wlan-dongle-ohne-sd-karte-941658147/"
   },
   {
    "buyer_protection": false,
@@ -9983,7 +9971,10 @@
    "1322363666",
    "937606685",
    "1879256502",
-   "1120756585"
+   "1120756585",
+   "1876346121",
+   "789313542",
+   "1098109304"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11669,7 +11660,9 @@
    "1857004313",
    "1129346969",
    "1400800498",
-   "1473238226"
+   "1473238226",
+   "1756375740",
+   "1942354263"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
