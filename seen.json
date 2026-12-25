@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 32,
+  "vinted": 33,
   "willhaben": 0
  },
  "initialized": [
@@ -630,18 +630,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Ampflwang",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1923707326",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 45.0,
-   "search": "Game Boy",
-   "title": "Nintendo Pokemon Gold Edition Game Boy",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-pokemon-gold-edition-game-boy-1923707326/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Innsbruck",
    "found_at": "2026-12-15T22:12:02+00:00",
    "id": "1527524707",
@@ -687,6 +675,18 @@
    "search": "Game Boy",
    "title": "Nintendo Gameboy Color - The Flintstones",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-the-flintstones-1159078699/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 23. Bezirk, Liesing",
+   "found_at": "2026-12-25T15:45:06+00:00",
+   "id": "1806867494",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 39.99,
+   "search": "Game Boy",
+   "title": "R36S | Gameboy | Spielkonsole | Original | NEU | 20.000 Spiele | Retro",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/r36s-gameboy-spielkonsole-original-neu-20-000-spiele-retro-1806867494/"
   },
   {
    "buyer_protection": false,
@@ -9972,7 +9972,18 @@
    "1197093008",
    "878935834",
    "1035458751",
-   "1682579647"
+   "1682579647",
+   "1003553214",
+   "1916651788",
+   "1666733570",
+   "1995054126",
+   "1216375515",
+   "1472879848",
+   "1910503273",
+   "1322363666",
+   "937606685",
+   "1879256502",
+   "1120756585"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10941,7 +10952,8 @@
    "800150508",
    "941658147",
    "1233409704",
-   "1961934261"
+   "1961934261",
+   "1806867494"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11655,7 +11667,9 @@
    "1435796485",
    "797367730",
    "1857004313",
-   "1129346969"
+   "1129346969",
+   "1400800498",
+   "1473238226"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
