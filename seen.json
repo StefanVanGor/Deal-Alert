@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 35,
+  "vinted": 36,
   "willhaben": 0
  },
  "initialized": [
@@ -690,18 +690,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Ansfelden",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1159078699",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Nintendo Gameboy Color - The Flintstones",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-the-flintstones-1159078699/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Wien, 21. Bezirk, Floridsdorf",
    "found_at": "2026-12-26T00:52:15+00:00",
    "id": "1382222993",
@@ -927,18 +915,6 @@
    "search": "Game Boy",
    "title": "Nintendo Gameboy The Flintstones, Die Familie Feuerstein",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-the-flintstones-die-familie-feuerstein-1646193738/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Jenbach",
-   "found_at": "2026-12-13T16:21:35+00:00",
-   "id": "1340031772",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 52.0,
-   "search": "Game Boy",
-   "title": "Gameboy Pocket silber mit spiel",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-pocket-silber-mit-spiel-1340031772/"
   },
   {
    "buyer_protection": false,
@@ -10023,7 +9999,9 @@
    "1876346121",
    "789313542",
    "1098109304",
-   "912467847"
+   "912467847",
+   "1730857941",
+   "1123510871"
   ],
   "willhaben:Game Boy": [
    "1922559368",
