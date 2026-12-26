@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 34,
+  "vinted": 35,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,30 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 10. Bezirk, Favoriten",
+   "found_at": "2026-12-26T00:52:15+00:00",
+   "id": "1752316517",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 35.0,
+   "search": "Game Boy",
+   "title": "Game Boy Advance LCD Modding-Kit + Gehäuse",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-lcd-modding-kit-gehaeuse-1752316517/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Baumgarten",
+   "found_at": "2026-12-26T00:52:15+00:00",
+   "id": "1686649613",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 60.0,
+   "search": "Game Boy",
+   "title": "Game Boy",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-1686649613/"
+  },
   {
    "buyer_protection": false,
    "extra": "Wien, 10. Bezirk, Favoriten",
@@ -347,7 +371,7 @@
    "id": "1824773562",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 59.99,
+   "price": 50.0,
    "search": "Game Boy",
    "title": "Nintendo Game Boy Color Kiwi Gruen CGB-001 Konsole Retro Handheld Funktioniert",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-game-boy-color-kiwi-gruen-cgb-001-konsole-retro-handheld-funktioniert-1824773562/"
@@ -675,6 +699,30 @@
    "search": "Game Boy",
    "title": "Nintendo Gameboy Color - The Flintstones",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-the-flintstones-1159078699/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 21. Bezirk, Floridsdorf",
+   "found_at": "2026-12-26T00:52:15+00:00",
+   "id": "1382222993",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 60.0,
+   "search": "Game Boy",
+   "title": "Nintendo Gameboy Color Konsole Transparent Clear Original",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-konsole-transparent-clear-original-1382222993/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 21. Bezirk, Floridsdorf",
+   "found_at": "2026-12-26T00:52:15+00:00",
+   "id": "2039823750",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 40.0,
+   "search": "Game Boy",
+   "title": "Nintendo Gameboy Color Konsole Berry Original",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-konsole-berry-original-2039823750/"
   },
   {
    "buyer_protection": false,
@@ -9974,7 +10022,8 @@
    "1120756585",
    "1876346121",
    "789313542",
-   "1098109304"
+   "1098109304",
+   "912467847"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10944,7 +10993,11 @@
    "941658147",
    "1233409704",
    "1961934261",
-   "1806867494"
+   "1806867494",
+   "1752316517",
+   "1686649613",
+   "1382222993",
+   "2039823750"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
