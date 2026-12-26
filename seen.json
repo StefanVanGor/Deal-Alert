@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 36,
+  "vinted": 37,
   "willhaben": 0
  },
  "initialized": [
@@ -366,18 +366,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wien, 22. Bezirk, Donaustadt",
-   "found_at": "2026-12-12T10:44:04+00:00",
-   "id": "1824773562",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 50.0,
-   "search": "Game Boy",
-   "title": "Nintendo Game Boy Color Kiwi Gruen CGB-001 Konsole Retro Handheld Funktioniert",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-game-boy-color-kiwi-gruen-cgb-001-konsole-retro-handheld-funktioniert-1824773562/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Ausserbraz",
    "found_at": "2026-12-07T08:25:56+00:00",
    "id": "1693354600",
@@ -690,6 +678,18 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Langenlois",
+   "found_at": "2026-12-26T13:52:36+00:00",
+   "id": "2037958655",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 30.0,
+   "search": "Game Boy",
+   "title": "Gameboy spiel mario land",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-spiel-mario-land-2037958655/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Wien, 21. Bezirk, Floridsdorf",
    "found_at": "2026-12-26T00:52:15+00:00",
    "id": "1382222993",
@@ -899,7 +899,7 @@
    "id": "1517790839",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 55.0,
+   "price": 50.0,
    "search": "Game Boy",
    "title": "Gameboy Color",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1517790839/"
@@ -10001,7 +10001,20 @@
    "1098109304",
    "912467847",
    "1730857941",
-   "1123510871"
+   "1123510871",
+   "1192333424",
+   "1208834098",
+   "903344372",
+   "2033531244",
+   "1161736376",
+   "1219542418",
+   "1121097644",
+   "1670250804",
+   "1236681266",
+   "1890372356",
+   "1078950476",
+   "1709280993",
+   "1860505429"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10975,7 +10988,8 @@
    "1752316517",
    "1686649613",
    "1382222993",
-   "2039823750"
+   "2039823750",
+   "2037958655"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11693,7 +11707,9 @@
    "1400800498",
    "1473238226",
    "1756375740",
-   "1942354263"
+   "1942354263",
+   "912527835",
+   "1108842434"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
