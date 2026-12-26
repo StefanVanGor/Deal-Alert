@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 37,
+  "vinted": 38,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,30 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Ried im Innkreis",
+   "found_at": "2026-12-26T18:31:58+00:00",
+   "id": "1641552251",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Game Boy Pocket Rot",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-pocket-rot-1641552251/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Ried im Innkreis",
+   "found_at": "2026-12-26T18:31:58+00:00",
+   "id": "2110344849",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Game Boy Color durchsichtig",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-color-durchsichtig-2110344849/"
+  },
   {
    "buyer_protection": false,
    "extra": "Wien, 10. Bezirk, Favoriten",
@@ -699,18 +723,6 @@
    "search": "Game Boy",
    "title": "Nintendo Gameboy Color Konsole Transparent Clear Original",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-konsole-transparent-clear-original-1382222993/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 21. Bezirk, Floridsdorf",
-   "found_at": "2026-12-26T00:52:15+00:00",
-   "id": "2039823750",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 40.0,
-   "search": "Game Boy",
-   "title": "Nintendo Gameboy Color Konsole Berry Original",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-konsole-berry-original-2039823750/"
   },
   {
    "buyer_protection": false,
@@ -10014,7 +10026,15 @@
    "1890372356",
    "1078950476",
    "1709280993",
-   "1860505429"
+   "1860505429",
+   "1852572429",
+   "860111703",
+   "1679613710",
+   "1004029006",
+   "1801981057",
+   "1528877869",
+   "1478435470",
+   "1628966077"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -10989,7 +11009,9 @@
    "1686649613",
    "1382222993",
    "2039823750",
-   "2037958655"
+   "2037958655",
+   "1641552251",
+   "2110344849"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11709,7 +11731,10 @@
    "1756375740",
    "1942354263",
    "912527835",
-   "1108842434"
+   "1108842434",
+   "1589520910",
+   "795822283",
+   "1196988720"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
