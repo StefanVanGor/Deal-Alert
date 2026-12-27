@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 43,
+  "vinted": 44,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,18 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Wels",
+   "found_at": "2026-12-27T19:27:44+00:00",
+   "id": "938703167",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 25.0,
+   "search": "Game Boy",
+   "title": "Game Boy Tasche Vintage",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-tasche-vintage-938703167/"
+  },
   {
    "buyer_protection": false,
    "extra": "Bauxberg",
@@ -11061,7 +11073,8 @@
    "1427274822",
    "1461600702",
    "1442579366",
-   "1166067421"
+   "1166067421",
+   "938703167"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
