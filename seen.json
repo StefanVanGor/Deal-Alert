@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 40,
+  "vinted": 41,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,18 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Ebenfurth",
+   "found_at": "2026-12-27T07:50:12+00:00",
+   "id": "1847553684",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Game Boy Case",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-case-1847553684/"
+  },
   {
    "buyer_protection": false,
    "extra": "Ried im Innkreis",
@@ -678,15 +690,15 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Ebenfurth",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1006624726",
+   "extra": "Wien, 18. Bezirk, Währing",
+   "found_at": "2026-12-27T07:50:12+00:00",
+   "id": "1427274822",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 50.0,
+   "price": 60.0,
    "search": "Game Boy",
-   "title": "Game Boy Case",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-case-1006624726/"
+   "title": "Nintendo DS lite - schwarz",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-lite-schwarz-1427274822/"
   },
   {
    "buyer_protection": false,
@@ -769,8 +781,8 @@
    "platform": "willhaben",
    "price": 40.0,
    "search": "Game Boy",
-   "title": "Gameboy Color mario&joshi in Ovp",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-mario-joshi-in-ovp-957172430/"
+   "title": "Gameboy Color mario&joshi mit ovp",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-mario-joshi-mit-ovp-957172430/"
   },
   {
    "buyer_protection": false,
@@ -10024,7 +10036,10 @@
    "1478435470",
    "1628966077",
    "781918577",
-   "902688569"
+   "902688569",
+   "1366931236",
+   "1248696191",
+   "1680107173"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11001,7 +11016,9 @@
    "2039823750",
    "2037958655",
    "1641552251",
-   "2110344849"
+   "2110344849",
+   "1847553684",
+   "1427274822"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
