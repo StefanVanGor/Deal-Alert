@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 41,
+  "vinted": 42,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,18 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 22. Bezirk, Donaustadt",
+   "found_at": "2026-12-27T14:56:33+00:00",
+   "id": "1461600702",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 49.0,
+   "search": "Game Boy",
+   "title": "Nintendo Game Boy Pocket - Silber",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-game-boy-pocket-silber-1461600702/"
+  },
   {
    "buyer_protection": false,
    "extra": "Ebenfurth",
@@ -690,6 +702,18 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Hatzenbach",
+   "found_at": "2026-12-27T14:56:33+00:00",
+   "id": "1442579366",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 30.0,
+   "search": "Game Boy",
+   "title": "Nintendo Gameboy Color Road Rash",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-road-rash-1442579366/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Wien, 18. Bezirk, Währing",
    "found_at": "2026-12-27T07:50:12+00:00",
    "id": "1427274822",
@@ -699,18 +723,6 @@
    "search": "Game Boy",
    "title": "Nintendo DS lite - schwarz",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-lite-schwarz-1427274822/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Langenlois",
-   "found_at": "2026-12-26T13:52:36+00:00",
-   "id": "2037958655",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 30.0,
-   "search": "Game Boy",
-   "title": "Gameboy spiel mario land",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-spiel-mario-land-2037958655/"
   },
   {
    "buyer_protection": false,
@@ -10039,7 +10051,20 @@
    "902688569",
    "1366931236",
    "1248696191",
-   "1680107173"
+   "1680107173",
+   "843651465",
+   "1303657560",
+   "1402059646",
+   "1015040166",
+   "1124508149",
+   "865123993",
+   "867910776",
+   "1919538963",
+   "1644179395",
+   "852035099",
+   "1490595570",
+   "1274341749",
+   "1083442120"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11018,7 +11043,9 @@
    "1641552251",
    "2110344849",
    "1847553684",
-   "1427274822"
+   "1427274822",
+   "1461600702",
+   "1442579366"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11741,7 +11768,13 @@
    "1108842434",
    "1589520910",
    "795822283",
-   "1196988720"
+   "1196988720",
+   "830593892",
+   "1911456431",
+   "1084757792",
+   "1859628448",
+   "1323764008",
+   "2126806198"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
