@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 46,
+  "vinted": 47,
   "willhaben": 0
  },
  "initialized": [
@@ -30,6 +30,30 @@
  "listings": [
   {
    "buyer_protection": false,
+   "extra": "Ansfelden",
+   "found_at": "2026-12-28T10:34:02+00:00",
+   "id": "1858796536",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Nintendo Gameboy Color - The Flintstones",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-the-flintstones-1858796536/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 14. Bezirk, Penzing",
+   "found_at": "2026-12-28T10:34:02+00:00",
+   "id": "1627975088",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 39.0,
+   "search": "Game Boy",
+   "title": "Game Boy ASCII Carry-All DLX Transportkoffer",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-ascii-carry-all-dlx-transportkoffer-1627975088/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Wels",
    "found_at": "2026-12-27T19:27:44+00:00",
    "id": "938703167",
@@ -39,18 +63,6 @@
    "search": "Game Boy",
    "title": "Game Boy Tasche Vintage",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-tasche-vintage-938703167/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Bauxberg",
-   "found_at": "2026-12-27T19:13:51+00:00",
-   "id": "1166067421",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 59.0,
-   "search": "Game Boy",
-   "title": "Nintendo DSi Schwarz - Top Zustand, inkl. Stift",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-dsi-schwarz-top-zustand-inkl-stift-1166067421/"
   },
   {
    "buyer_protection": false,
@@ -714,15 +726,15 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wien, 14. Bezirk, Penzing",
-   "found_at": "2026-12-15T22:12:02+00:00",
-   "id": "1769565807",
+   "extra": "Klagenfurt",
+   "found_at": "2026-12-28T10:34:02+00:00",
+   "id": "1242284412",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 39.0,
+   "price": 20.0,
    "search": "Game Boy",
-   "title": "Game Boy ASCII Carry-All DLX Transportkoffer",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-ascii-carry-all-dlx-transportkoffer-1769565807/"
+   "title": "Nintendo Gameboy Camera Rot Verpackung (OVP)",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-camera-rot-verpackung-ovp-1242284412/"
   },
   {
    "buyer_protection": false,
@@ -10093,7 +10105,13 @@
    "1902849496",
    "1562919878",
    "1216945532",
-   "1435619941"
+   "1435619941",
+   "1694720721",
+   "1094047565",
+   "1349843029",
+   "1868751361",
+   "1810790339",
+   "1730655220"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11076,7 +11094,10 @@
    "1461600702",
    "1442579366",
    "1166067421",
-   "938703167"
+   "938703167",
+   "1858796536",
+   "1627975088",
+   "1242284412"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11807,7 +11828,9 @@
    "1323764008",
    "2126806198",
    "1483108020",
-   "816969168"
+   "816969168",
+   "1249857189",
+   "1867757136"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
