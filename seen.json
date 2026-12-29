@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 49,
+  "vinted": 50,
   "willhaben": 0
  },
  "initialized": [
@@ -438,18 +438,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Graz",
-   "found_at": "2026-12-12T10:44:04+00:00",
-   "id": "1010616764",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 25.0,
-   "search": "Game Boy",
-   "title": "Original Nintendo GBA Wireless Adapter AGB-015 | Game Boy Advance",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-nintendo-gba-wireless-adapter-agb-015-game-boy-advance-1010616764/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Wien, 12. Bezirk, Meidling",
    "found_at": "2026-12-09T10:07:03+00:00",
    "id": "2001737675",
@@ -747,6 +735,42 @@
    "search": "Game Boy",
    "title": "Nintendo DS (Klassik / \"Phat\") Silber Set - Inkl. Ladekabel, Tasche & Stifte",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-klassik-phat-silber-set-inkl-ladekabel-tasche-stifte-812733922/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Innsbruck",
+   "found_at": "2026-12-15T22:12:02+00:00",
+   "id": "1527524707",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Original Nintendo GameCube - Game Boy Advance Linkkabel (DOL-011) Gameboy",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-nintendo-gamecube-game-boy-advance-linkkabel-dol-011-gameboy-1527524707/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Schönabrunn",
+   "found_at": "2026-12-29T11:43:17+00:00",
+   "id": "1365226317",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 25.0,
+   "search": "Game Boy",
+   "title": "Super Nintendo (SNES) - Super Gameboy Adapter",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/super-nintendo-snes-super-gameboy-adapter-1365226317/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Judenburg",
+   "found_at": "2026-12-29T11:43:17+00:00",
+   "id": "1471554902",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 55.0,
+   "search": "Game Boy",
+   "title": "OVP Cover plate nintendo new 3ds",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ovp-cover-plate-nintendo-new-3ds-1471554902/"
   },
   {
    "buyer_protection": false,
@@ -1263,42 +1287,6 @@
    "search": "Game Boy",
    "title": "Gameboy - WWF King of the Ring",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-wwf-king-of-the-ring-808152404/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Innsbruck",
-   "found_at": "2026-12-15T22:12:02+00:00",
-   "id": "1527524707",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Original Nintendo GameCube - Game Boy Advance Linkkabel (DOL-011) Gameboy",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-nintendo-gamecube-game-boy-advance-linkkabel-dol-011-gameboy-1527524707/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Salzburg",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1066974541",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Gameboy Pink Edition",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-pink-edition-1066974541/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Judenburg",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1480454447",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 55.0,
-   "search": "Game Boy",
-   "title": "OVP Cover plate nintendo new 3ds",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ovp-cover-plate-nintendo-new-3ds-1480454447/"
   },
   {
    "buyer_protection": false,
@@ -10200,7 +10188,15 @@
    "1906442764",
    "2097865209",
    "1150834174",
-   "1460687951"
+   "1460687951",
+   "1607033900",
+   "1979467782",
+   "1341585221",
+   "1247552580",
+   "2062444707",
+   "857902726",
+   "1219717282",
+   "2014293279"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11191,7 +11187,9 @@
    "2052204436",
    "1196371051",
    "1236388760",
-   "1852777586"
+   "1852777586",
+   "1365226317",
+   "1471554902"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11929,7 +11927,10 @@
    "1373598466",
    "987787677",
    "1758353131",
-   "1821046635"
+   "1821046635",
+   "2058166568",
+   "1105157855",
+   "979525613"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
