@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 50,
+  "vinted": 51,
   "willhaben": 0
  },
  "initialized": [
@@ -207,6 +207,18 @@
    "search": "Game Boy",
    "title": "Game Boy Color Atomic Purple CGB-001",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-color-atomic-purple-cgb-001-800150508/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Gänserndorf",
+   "found_at": "2026-12-29T19:12:13+00:00",
+   "id": "1919501279",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 55.0,
+   "search": "Game Boy",
+   "title": "Nintendo Game Boy Advance AGB-001 schwarz mit Tasche",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-game-boy-advance-agb-001-schwarz-mit-tasche-1919501279/"
   },
   {
    "buyer_protection": false,
@@ -738,18 +750,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Innsbruck",
-   "found_at": "2026-12-15T22:12:02+00:00",
-   "id": "1527524707",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Original Nintendo GameCube - Game Boy Advance Linkkabel (DOL-011) Gameboy",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-nintendo-gamecube-game-boy-advance-linkkabel-dol-011-gameboy-1527524707/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Schönabrunn",
    "found_at": "2026-12-29T11:43:17+00:00",
    "id": "1365226317",
@@ -781,8 +781,8 @@
    "platform": "willhaben",
    "price": 50.0,
    "search": "Game Boy",
-   "title": "PowKiddy (Gameboy)",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/powkiddy-gameboy-1852777586/"
+   "title": "PowKiddy (Gameboy) über 30.000 spiele",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/powkiddy-gameboy-ueber-30-000-spiele-1852777586/"
   },
   {
    "buyer_protection": false,
@@ -1014,18 +1014,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Wien, 21. Bezirk, Floridsdorf",
-   "found_at": "2026-12-17T07:12:19+00:00",
-   "id": "1517790839",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 50.0,
-   "search": "Game Boy",
-   "title": "Gameboy Color",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1517790839/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Villach",
    "found_at": "2026-12-12T10:44:04+00:00",
    "id": "1646193738",
@@ -1206,18 +1194,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Dietersdorf",
-   "found_at": "2026-12-22T18:14:05+00:00",
-   "id": "1311367995",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 55.0,
-   "search": "Game Boy",
-   "title": "Gameboy Color",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1311367995/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Wien, 11. Bezirk, Simmering",
    "found_at": "2026-11-21T10:16:06+00:00",
    "id": "858934009",
@@ -1290,6 +1266,30 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Innsbruck",
+   "found_at": "2026-12-15T22:12:02+00:00",
+   "id": "1527524707",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Original Nintendo GameCube - Game Boy Advance Linkkabel (DOL-011) Gameboy",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-nintendo-gamecube-game-boy-advance-linkkabel-dol-011-gameboy-1527524707/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Sankt Martin im Sulmtal",
+   "found_at": "2026-12-29T19:12:13+00:00",
+   "id": "928345887",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "Anzeige: Nintendo DS Lite - Schwarz (USG-001, Scharnier defekt)",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anzeige-nintendo-ds-lite-schwarz-usg-001-scharnier-defekt-928345887/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Wien, 20. Bezirk, Brigittenau",
    "found_at": "2026-12-18T14:20:08+00:00",
    "id": "1703042846",
@@ -1321,7 +1321,7 @@
    "platform": "willhaben",
    "price": 80.0,
    "search": "Nintendo Switch",
-   "title": "Nintendo Switch Lite",
+   "title": "(reserviert) Nintendo Switch Lite",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-switch-lite-1758353131/"
   },
   {
@@ -10196,7 +10196,14 @@
    "2062444707",
    "857902726",
    "1219717282",
-   "2014293279"
+   "2014293279",
+   "2095940067",
+   "1350926099",
+   "1704223451",
+   "2100262727",
+   "1840148706",
+   "906356488",
+   "1023914168"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11189,7 +11196,9 @@
    "1236388760",
    "1852777586",
    "1365226317",
-   "1471554902"
+   "1471554902",
+   "1919501279",
+   "928345887"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
