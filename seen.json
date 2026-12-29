@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 48,
+  "vinted": 49,
   "willhaben": 0
  },
  "initialized": [
@@ -157,8 +157,8 @@
    "platform": "willhaben",
    "price": 35.0,
    "search": "Game Boy",
-   "title": "Game Boy Advance LCD Modding-Kit + Gehäuse",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-lcd-modding-kit-gehaeuse-1752316517/"
+   "title": "Game Boy Advance Modding-Kit + Gehäuse",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-modding-kit-gehaeuse-1752316517/"
   },
   {
    "buyer_protection": false,
@@ -10199,7 +10199,8 @@
    "1477546465",
    "1906442764",
    "2097865209",
-   "1150834174"
+   "1150834174",
+   "1460687951"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11927,7 +11928,8 @@
    "844787399",
    "1373598466",
    "987787677",
-   "1758353131"
+   "1758353131",
+   "1821046635"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
