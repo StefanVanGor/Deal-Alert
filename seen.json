@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 52,
+  "vinted": 53,
   "willhaben": 0
  },
  "initialized": [
@@ -738,18 +738,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Innsbruck",
-   "found_at": "2026-12-15T22:12:02+00:00",
-   "id": "1527524707",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Original Nintendo GameCube - Game Boy Advance Linkkabel (DOL-011) Gameboy",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-nintendo-gamecube-game-boy-advance-linkkabel-dol-011-gameboy-1527524707/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Schönabrunn",
    "found_at": "2026-12-29T11:43:17+00:00",
    "id": "1365226317",
@@ -1251,18 +1239,6 @@
    "search": "Game Boy",
    "title": "Gameboy",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-1585569181/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Lansach",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "808152404",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 45.0,
-   "search": "Game Boy",
-   "title": "Gameboy - WWF King of the Ring",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-wwf-king-of-the-ring-808152404/"
   },
   {
    "buyer_protection": false,
@@ -10207,7 +10183,12 @@
    "1900016686",
    "1405818583",
    "863834354",
-   "1389950154"
+   "1389950154",
+   "1028229558",
+   "854632718",
+   "1797001832",
+   "1662800030",
+   "983703114"
   ],
   "willhaben:Game Boy": [
    "1922559368",
