@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 54,
+  "vinted": 55,
   "willhaben": 0
  },
  "initialized": [
@@ -1333,7 +1333,7 @@
    "platform": "willhaben",
    "price": 80.0,
    "search": "Nintendo Switch",
-   "title": "Nintendo Switch Lite",
+   "title": "(reserviert) Nintendo Switch Lite",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-switch-lite-1535510526/"
   },
   {
@@ -10232,7 +10232,13 @@
    "1682014634",
    "1373083001",
    "1104480694",
-   "1022415772"
+   "1022415772",
+   "1665688666",
+   "1432392311",
+   "1802354231",
+   "2008614227",
+   "1389852095",
+   "2011880482"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11975,7 +11981,8 @@
    "970801777",
    "910430969",
    "1288802103",
-   "1535510526"
+   "1535510526",
+   "1838647103"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
