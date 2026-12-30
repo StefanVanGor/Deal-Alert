@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 53,
+  "vinted": 54,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,18 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Rettenstein",
+   "found_at": "2026-12-30T15:22:19+00:00",
+   "id": "959437767",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 43.0,
+   "search": "Game Boy",
+   "title": "Doom Nintendo game boy advance",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/doom-nintendo-game-boy-advance-959437767/"
+  },
   {
    "buyer_protection": false,
    "extra": "Leonding",
@@ -546,6 +558,18 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Klagenfurt",
+   "found_at": "2026-12-30T15:22:19+00:00",
+   "id": "1260028577",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 50.0,
+   "search": "Game Boy",
+   "title": "R36S V20 Retro Gaming Handheld - Transparent Lila",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/r36s-v20-retro-gaming-handheld-transparent-lila-1260028577/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Ertl",
    "found_at": "2026-12-01T07:23:11+00:00",
    "id": "1755063794",
@@ -579,6 +603,18 @@
    "search": "Game Boy",
    "title": "DuckTales 2 - Nintendo Game Boy Spielmodul",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ducktales-2-nintendo-game-boy-spielmodul-1254422703/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Maria Saal",
+   "found_at": "2026-12-30T15:22:19+00:00",
+   "id": "1738855806",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 44.5,
+   "search": "Game Boy",
+   "title": "Batman Begins - Game Boy Advance (NEU & OVP / Factory Sealed)",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/batman-begins-game-boy-advance-neu-ovp-factory-sealed-1738855806/"
   },
   {
    "buyer_protection": false,
@@ -714,27 +750,15 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Mödling",
-   "found_at": "2026-11-21T22:08:36+00:00",
-   "id": "1967900245",
+   "extra": "Rettenstein",
+   "found_at": "2026-12-30T15:22:19+00:00",
+   "id": "1227126824",
    "paylivery": true,
    "platform": "willhaben",
    "price": 25.0,
    "search": "Game Boy",
-   "title": "Pocket Bomberman - Original Nintendo Game Boy Spiel (DMG-AKOP-EUR) inkl. Hülle",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pocket-bomberman-original-nintendo-game-boy-spiel-dmg-akop-eur-inkl-huelle-1967900245/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Linz",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "812733922",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 45.0,
-   "search": "Game Boy",
-   "title": "Nintendo DS (Klassik / \"Phat\") Silber Set - Inkl. Ladekabel, Tasche & Stifte",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-klassik-phat-silber-set-inkl-ladekabel-tasche-stifte-812733922/"
+   "title": "Reign of Fire Herrschaft des Feuers nintendo gameboy advance",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/reign-of-fire-herrschaft-des-feuers-nintendo-gameboy-advance-1227126824/"
   },
   {
    "buyer_protection": false,
@@ -1062,18 +1086,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Dietersdorf",
-   "found_at": "2026-12-20T14:35:31+00:00",
-   "id": "1737006445",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 55.0,
-   "search": "Game Boy",
-   "title": "Gameboy Color",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-1737006445/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Klagenfurt",
    "found_at": "2026-11-29T11:35:49+00:00",
    "id": "1237190376",
@@ -1278,6 +1290,18 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Linz",
+   "found_at": "2026-11-18T17:28:05+00:00",
+   "id": "812733922",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 45.0,
+   "search": "Game Boy",
+   "title": "Nintendo DS (Klassik / \"Phat\") Silber Set - Inkl. Ladekabel, Tasche & Stifte",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-klassik-phat-silber-set-inkl-ladekabel-tasche-stifte-812733922/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Zell an der Pram",
    "found_at": "2026-12-30T00:40:05+00:00",
    "id": "910430969",
@@ -1299,6 +1323,18 @@
    "search": "Nintendo Switch",
    "title": "(reserviert) Nintendo Switch Lite",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-switch-lite-1758353131/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 16. Bezirk, Ottakring",
+   "found_at": "2026-12-30T15:22:19+00:00",
+   "id": "1535510526",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 80.0,
+   "search": "Nintendo Switch",
+   "title": "Nintendo Switch Lite",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-switch-lite-1535510526/"
   },
   {
    "buyer_protection": false,
@@ -10188,7 +10224,15 @@
    "854632718",
    "1797001832",
    "1662800030",
-   "983703114"
+   "983703114",
+   "1414485862",
+   "838805695",
+   "1375561656",
+   "1498954807",
+   "1682014634",
+   "1373083001",
+   "1104480694",
+   "1022415772"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11183,7 +11227,10 @@
    "1365226317",
    "1471554902",
    "1919501279",
-   "928345887"
+   "928345887",
+   "959437767",
+   "1260028577",
+   "1227126824"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -11926,7 +11973,9 @@
    "1105157855",
    "979525613",
    "970801777",
-   "910430969"
+   "910430969",
+   "1288802103",
+   "1535510526"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
