@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 51,
+  "vinted": 52,
   "willhaben": 0
  },
  "initialized": [
@@ -522,18 +522,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Aigen im Ennstal",
-   "found_at": "2026-12-04T20:28:38+00:00",
-   "id": "1949922822",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 26.0,
-   "search": "Game Boy",
-   "title": "Nintendo DS Set",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-set-1949922822/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Wien, 09. Bezirk, Alsergrund",
    "found_at": "2026-12-04T15:10:29+00:00",
    "id": "1486015320",
@@ -750,6 +738,18 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Innsbruck",
+   "found_at": "2026-12-15T22:12:02+00:00",
+   "id": "1527524707",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Original Nintendo GameCube - Game Boy Advance Linkkabel (DOL-011) Gameboy",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-nintendo-gamecube-game-boy-advance-linkkabel-dol-011-gameboy-1527524707/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Schönabrunn",
    "found_at": "2026-12-29T11:43:17+00:00",
    "id": "1365226317",
@@ -887,7 +887,7 @@
    "id": "957172430",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 40.0,
+   "price": 35.0,
    "search": "Game Boy",
    "title": "Gameboy Color mario&joshi mit ovp",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-color-mario-joshi-mit-ovp-957172430/"
@@ -1266,18 +1266,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Innsbruck",
-   "found_at": "2026-12-15T22:12:02+00:00",
-   "id": "1527524707",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Original Nintendo GameCube - Game Boy Advance Linkkabel (DOL-011) Gameboy",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-nintendo-gamecube-game-boy-advance-linkkabel-dol-011-gameboy-1527524707/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Sankt Martin im Sulmtal",
    "found_at": "2026-12-29T19:12:13+00:00",
    "id": "928345887",
@@ -1311,6 +1299,18 @@
    "search": "Game Boy",
    "title": "Nintendo DSL + Stylus + Charger",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-dsl-stylus-charger-1272044024/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Zell an der Pram",
+   "found_at": "2026-12-30T00:40:05+00:00",
+   "id": "910430969",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 69.0,
+   "search": "Nintendo Switch",
+   "title": "Nintendo Switch Lite",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-switch-lite-910430969/"
   },
   {
    "buyer_protection": false,
@@ -10203,7 +10203,11 @@
    "2100262727",
    "1840148706",
    "906356488",
-   "1023914168"
+   "1023914168",
+   "1900016686",
+   "1405818583",
+   "863834354",
+   "1389950154"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11939,7 +11943,9 @@
    "1821046635",
    "2058166568",
    "1105157855",
-   "979525613"
+   "979525613",
+   "970801777",
+   "910430969"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
