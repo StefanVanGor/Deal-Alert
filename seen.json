@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 58,
+  "vinted": 59,
   "willhaben": 0
  },
  "initialized": [
@@ -831,18 +831,6 @@
    "search": "Game Boy",
    "title": "Nintendo DS lite - schwarz",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-lite-schwarz-1427274822/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 21. Bezirk, Floridsdorf",
-   "found_at": "2026-12-26T00:52:15+00:00",
-   "id": "1382222993",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 60.0,
-   "search": "Game Boy",
-   "title": "Nintendo Gameboy Color Konsole Transparent Clear Original",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-color-konsole-transparent-clear-original-1382222993/"
   },
   {
    "buyer_protection": false,
@@ -10272,7 +10260,9 @@
    "1783666360",
    "2109863199",
    "1502741729",
-   "2112072124"
+   "2112072124",
+   "1608554007",
+   "1901344519"
   ],
   "willhaben:Game Boy": [
    "1922559368",
