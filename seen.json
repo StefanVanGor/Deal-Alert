@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 61,
+  "vinted": 62,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,18 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Ried im Innkreis",
+   "found_at": "2027-01-01T18:41:57+00:00",
+   "id": "1475218931",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 59.0,
+   "search": "Game Boy",
+   "title": "Game Boy Classic - für Bastler",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-classic-fuer-bastler-1475218931/"
+  },
   {
    "buyer_protection": false,
    "extra": "Rettenstein",
@@ -738,15 +750,27 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Mödling",
-   "found_at": "2026-11-21T22:08:36+00:00",
-   "id": "1558357876",
+   "extra": "Wien, 23. Bezirk, Liesing",
+   "found_at": "2027-01-01T18:41:57+00:00",
+   "id": "1480868759",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 20.0,
+   "price": 30.0,
    "search": "Game Boy",
-   "title": "T2: Terminator 2 - Judgment Day - Original Nintendo Game Boy Spiel (DMG-TZ-FRG) inkl. Hülle",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/t2-terminator-2-judgment-day-original-nintendo-game-boy-spiel-dmg-tz-frg-inkl-huelle-1558357876/"
+   "title": "Bomberman spiel gameboy",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bomberman-spiel-gameboy-1480868759/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 23. Bezirk, Liesing",
+   "found_at": "2027-01-01T18:41:57+00:00",
+   "id": "1820961075",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 30.0,
+   "search": "Game Boy",
+   "title": "Harry Potter spiel stein der weisen gameboy",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/harry-potter-spiel-stein-der-weisen-gameboy-1820961075/"
   },
   {
    "buyer_protection": false,
@@ -1059,6 +1083,18 @@
    "search": "Game Boy",
    "title": "Original Gameboy Color Display / Bildschirm",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-gameboy-color-display-bildschirm-1171625200/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Vasoldsberg",
+   "found_at": "2027-01-01T18:41:57+00:00",
+   "id": "1722909040",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 60.0,
+   "search": "Game Boy",
+   "title": "Anbernic 35XXSP Gameboy",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anbernic-35xxsp-gameboy-1722909040/"
   },
   {
    "buyer_protection": false,
@@ -10296,7 +10332,17 @@
    "885964435",
    "1555693932",
    "1018042563",
-   "1736585075"
+   "1736585075",
+   "1141864136",
+   "1934640638",
+   "1877423994",
+   "1727952824",
+   "1837809582",
+   "825182398",
+   "1311506946",
+   "2121932704",
+   "1683131222",
+   "877982670"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11298,7 +11344,11 @@
    "1593945400",
    "976484326",
    "1171625200",
-   "1510202549"
+   "1510202549",
+   "1475218931",
+   "1480868759",
+   "1820961075",
+   "1722909040"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -12047,7 +12097,11 @@
    "1838647103",
    "1438321653",
    "1849188984",
-   "1439158265"
+   "1439158265",
+   "1617029429",
+   "1705219442",
+   "1469499748",
+   "1263212845"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
