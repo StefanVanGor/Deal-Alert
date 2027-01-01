@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 60,
+  "vinted": 61,
   "willhaben": 0
  },
  "initialized": [
@@ -750,6 +750,18 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Wallern im Burgenland",
+   "found_at": "2027-01-01T10:54:59+00:00",
+   "id": "976484326",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 35.0,
+   "search": "Game Boy",
+   "title": "Nintendo Gameboy Defekt",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-defekt-976484326/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Rettenstein",
    "found_at": "2026-12-30T15:22:19+00:00",
    "id": "1227126824",
@@ -1038,6 +1050,18 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Oetz",
+   "found_at": "2027-01-01T10:54:59+00:00",
+   "id": "1171625200",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Original Gameboy Color Display / Bildschirm",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-gameboy-color-display-bildschirm-1171625200/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Linz",
    "found_at": "2026-12-15T22:12:02+00:00",
    "id": "1311525498",
@@ -1230,18 +1254,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Aich",
-   "found_at": "2026-11-18T17:28:05+00:00",
-   "id": "1585569181",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 35.0,
-   "search": "Game Boy",
-   "title": "Gameboy",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-1585569181/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Klagenfurt",
    "found_at": "2026-12-31T08:52:26+00:00",
    "id": "1593945400",
@@ -1259,10 +1271,22 @@
    "id": "928345887",
    "paylivery": true,
    "platform": "willhaben",
-   "price": 50.0,
+   "price": 33.0,
    "search": "Game Boy",
    "title": "Anzeige: Nintendo DS Lite - Schwarz (USG-001, Scharnier defekt)",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anzeige-nintendo-ds-lite-schwarz-usg-001-scharnier-defekt-928345887/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Sankt Martin im Sulmtal",
+   "found_at": "2027-01-01T10:54:59+00:00",
+   "id": "1510202549",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 55.0,
+   "search": "Game Boy",
+   "title": "Nintendo DS Lite Silber (USG-001) - funktionsfähig + Ladekabel",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-ds-lite-silber-usg-001-funktionsfaehig-ladekabel-1510202549/"
   },
   {
    "buyer_protection": false,
@@ -10263,7 +10287,16 @@
    "2112072124",
    "1608554007",
    "1901344519",
-   "1993872910"
+   "1993872910",
+   "1598212408",
+   "1015159583",
+   "2082242743",
+   "1172954640",
+   "1717350382",
+   "885964435",
+   "1555693932",
+   "1018042563",
+   "1736585075"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11262,7 +11295,10 @@
    "959437767",
    "1260028577",
    "1227126824",
-   "1593945400"
+   "1593945400",
+   "976484326",
+   "1171625200",
+   "1510202549"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
