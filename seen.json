@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 64,
+  "vinted": 65,
   "willhaben": 0
  },
  "initialized": [
@@ -51,18 +51,6 @@
    "search": "Game Boy",
    "title": "World Beachvolleyball - Nintendo Game Boy Spiel - Top Zustand",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/world-beachvolleyball-nintendo-game-boy-spiel-top-zustand-2096556460/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Ried im Innkreis",
-   "found_at": "2027-01-01T18:41:57+00:00",
-   "id": "1475218931",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 59.0,
-   "search": "Game Boy",
-   "title": "Game Boy Classic - für Bastler",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-classic-fuer-bastler-1475218931/"
   },
   {
    "buyer_protection": false,
@@ -255,18 +243,6 @@
    "search": "Game Boy",
    "title": "Game Boy Color Atomic Purple CGB-001",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-color-atomic-purple-cgb-001-800150508/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Gänserndorf",
-   "found_at": "2026-12-29T19:12:13+00:00",
-   "id": "1919501279",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 55.0,
-   "search": "Game Boy",
-   "title": "Nintendo Game Boy Advance AGB-001 schwarz mit Tasche",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-game-boy-advance-agb-001-schwarz-mit-tasche-1919501279/"
   },
   {
    "buyer_protection": false,
@@ -750,6 +726,42 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Eisenstadt",
+   "found_at": "2026-11-22T17:27:16+00:00",
+   "id": "1497285529",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 30.0,
+   "search": "Game Boy",
+   "title": "Game Boy Advance Wireless Adapter bzw. Link-Adapter",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-wireless-adapter-bzw-link-adapter-1497285529/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Wien, 19. Bezirk, Döbling",
+   "found_at": "2027-01-02T14:00:06+00:00",
+   "id": "1545653670",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Nintendo Super Game Boy - SNES - SNSP-027 - PAL",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-super-game-boy-snes-snsp-027-pal-1545653670/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Aich",
+   "found_at": "2027-01-02T14:00:06+00:00",
+   "id": "1794780063",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 35.0,
+   "search": "Game Boy",
+   "title": "Gameboy",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gameboy-1794780063/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Wien, 23. Bezirk, Liesing",
    "found_at": "2027-01-01T18:41:57+00:00",
    "id": "1480868759",
@@ -771,18 +783,6 @@
    "search": "Game Boy",
    "title": "Harry Potter spiel stein der weisen gameboy",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/harry-potter-spiel-stein-der-weisen-gameboy-1820961075/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wallern im Burgenland",
-   "found_at": "2027-01-01T10:54:59+00:00",
-   "id": "976484326",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 35.0,
-   "search": "Game Boy",
-   "title": "Nintendo Gameboy Defekt",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-gameboy-defekt-976484326/"
   },
   {
    "buyer_protection": false,
@@ -1347,18 +1347,6 @@
    "search": "Game Boy",
    "title": "Nintendo DSL + Stylus + Charger",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-dsl-stylus-charger-1272044024/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Eisenstadt",
-   "found_at": "2026-11-22T17:27:16+00:00",
-   "id": "1497285529",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 30.0,
-   "search": "Game Boy",
-   "title": "Game Boy Advance Wireless Adapter bzw. Link-Adapter",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-wireless-adapter-bzw-link-adapter-1497285529/"
   },
   {
    "buyer_protection": false,
@@ -10375,7 +10363,19 @@
    "2035110619",
    "926041573",
    "1541740566",
-   "884221951"
+   "884221951",
+   "2123661780",
+   "1926098534",
+   "1355750532",
+   "1157484728",
+   "2130388221",
+   "1485918939",
+   "1978976702",
+   "1370751211",
+   "1595146816",
+   "1050280788",
+   "783640594",
+   "1797471493"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11383,7 +11383,8 @@
    "1820961075",
    "1722909040",
    "1629968061",
-   "2096556460"
+   "2096556460",
+   "1794780063"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -12137,7 +12138,13 @@
    "1705219442",
    "1469499748",
    "1263212845",
-   "1424042499"
+   "1424042499",
+   "1255737944",
+   "1797349307",
+   "797306336",
+   "1492814746",
+   "879935829",
+   "1769281010"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
