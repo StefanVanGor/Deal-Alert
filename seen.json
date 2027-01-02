@@ -1,6 +1,6 @@
 {
  "fails": {
-  "vinted": 62,
+  "vinted": 63,
   "willhaben": 0
  },
  "initialized": [
@@ -28,6 +28,30 @@
   "willhaben:Pokemon Karten:retro karten"
  ],
  "listings": [
+  {
+   "buyer_protection": false,
+   "extra": "Christkindl",
+   "found_at": "2027-01-02T00:13:59+00:00",
+   "id": "1629968061",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 20.0,
+   "search": "Game Boy",
+   "title": "Pocket Bomber Man - Nintendo Game Boy Color",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pocket-bomber-man-nintendo-game-boy-color-1629968061/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Christkindl",
+   "found_at": "2027-01-02T00:13:59+00:00",
+   "id": "2096556460",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 35.0,
+   "search": "Game Boy",
+   "title": "World Beachvolleyball - Nintendo Game Boy Spiel - Top Zustand",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/world-beachvolleyball-nintendo-game-boy-spiel-top-zustand-2096556460/"
+  },
   {
    "buyer_protection": false,
    "extra": "Ried im Innkreis",
@@ -726,30 +750,6 @@
   },
   {
    "buyer_protection": false,
-   "extra": "Eisenstadt",
-   "found_at": "2026-11-22T17:27:16+00:00",
-   "id": "1497285529",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 30.0,
-   "search": "Game Boy",
-   "title": "Game Boy Advance Wireless Adapter bzw. Link-Adapter",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-wireless-adapter-bzw-link-adapter-1497285529/"
-  },
-  {
-   "buyer_protection": false,
-   "extra": "Wien, 19. Bezirk, Döbling",
-   "found_at": "2026-11-22T09:13:00+00:00",
-   "id": "1545653670",
-   "paylivery": true,
-   "platform": "willhaben",
-   "price": 20.0,
-   "search": "Game Boy",
-   "title": "Nintendo Super Game Boy - SNES - SNSP-027 - PAL",
-   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-super-game-boy-snes-snsp-027-pal-1545653670/"
-  },
-  {
-   "buyer_protection": false,
    "extra": "Wien, 23. Bezirk, Liesing",
    "found_at": "2027-01-01T18:41:57+00:00",
    "id": "1480868759",
@@ -1350,6 +1350,18 @@
   },
   {
    "buyer_protection": false,
+   "extra": "Eisenstadt",
+   "found_at": "2026-11-22T17:27:16+00:00",
+   "id": "1497285529",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 30.0,
+   "search": "Game Boy",
+   "title": "Game Boy Advance Wireless Adapter bzw. Link-Adapter",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/game-boy-advance-wireless-adapter-bzw-link-adapter-1497285529/"
+  },
+  {
+   "buyer_protection": false,
    "extra": "Linz",
    "found_at": "2026-11-18T17:28:05+00:00",
    "id": "812733922",
@@ -1407,6 +1419,18 @@
    "search": "Nintendo Switch",
    "title": "Diverse Nintendo Switch Lite Ersatzteile",
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/diverse-nintendo-switch-lite-ersatzteile-1179612786/"
+  },
+  {
+   "buyer_protection": false,
+   "extra": "Leibsdorf",
+   "found_at": "2027-01-02T00:13:59+00:00",
+   "id": "1424042499",
+   "paylivery": true,
+   "platform": "willhaben",
+   "price": 80.0,
+   "search": "Nintendo Switch",
+   "title": "Nintendo Switch lite + Spiel",
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nintendo-switch-lite-spiel-1424042499/"
   }
  ],
  "seen": {
@@ -10342,7 +10366,14 @@
    "1311506946",
    "2121932704",
    "1683131222",
-   "877982670"
+   "877982670",
+   "1256121998",
+   "876681853",
+   "1948541744",
+   "1456783908",
+   "1741701544",
+   "2035110619",
+   "926041573"
   ],
   "willhaben:Game Boy": [
    "1922559368",
@@ -11348,7 +11379,9 @@
    "1475218931",
    "1480868759",
    "1820961075",
-   "1722909040"
+   "1722909040",
+   "1629968061",
+   "2096556460"
   ],
   "willhaben:Nintendo Konsolen": [
    "1626269991",
@@ -12101,7 +12134,8 @@
    "1617029429",
    "1705219442",
    "1469499748",
-   "1263212845"
+   "1263212845",
+   "1424042499"
   ],
   "willhaben:Pokemon Karten": [
    "1485903807",
